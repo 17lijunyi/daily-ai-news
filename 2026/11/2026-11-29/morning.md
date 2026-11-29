@@ -12,3 +12,5 @@ GS 集团 11 月 28 日在江原道东海市北坪第二综合产业园区为东
 
 台积电在慕尼黑 2026 欧洲 OIP 生态研讨会上发布 AI Design Kit（ADK），把 A14 等先进工艺的设计规则、实现方法打包成 AI 智能体可直接读取的知识层。Cadence、Synopsys 的 EDA 智能体据此可用一句自然语言提示自动生成合格的自动布局布线参考流程，而以往准备这类脚本常需数周。台积电称 A14 设计规则数量较 5nm 增长 3.6 倍，目标把约 18 个月的芯片开发周期压缩到 12 个月以内；ADK 只覆盖物理实现环节，不取代 PDK 与 EDA 工具，也未公布量化的性能功耗面积收益。
 
+**来源**：[Chip Dispatch](https://chipdispatch.com/articles/tsmc-unveils-ai-design-kit-to-automate-chip-design-at-a14)
+
