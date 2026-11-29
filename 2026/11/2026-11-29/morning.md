@@ -24,3 +24,5 @@ GS 集团 11 月 28 日在江原道东海市北坪第二综合产业园区为东
 
 韩国 AI 医疗公司 Mediwhale 11 月 27 日宣布，其 Dr. Noon CVD 软件获得美国 FDA 510(k) 许可：结合视网膜照片的 AI 分析与患者年龄、性别，估算首次动脉粥样硬化性心血管疾病事件的 10 年风险，并分为低、中、高三档，适用人群为 45 至 79 岁、无既往心血管病史的成年人。该工具可复用基层诊所已有的糖尿病眼底检查相机，被称为首款获 FDA 许可的视网膜 AI 心脏风险评估软件；它只是辅助医生判断的风险提示，并非诊断，美国上市时间与定价尚未公布。
 
+**来源**：[AI Weekly](https://aiweekly.co/alerts/mediwhale-wins-fda-510k-clearance-for-retinal-ai-heart-risk-tool)
+
