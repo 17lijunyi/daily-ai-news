@@ -8,3 +8,5 @@ GS 集团 11 月 28 日在江原道东海市北坪第二综合产业园区为东
 
 **来源**：[Seoul Economic Daily](https://en.sedaily.com/business/2026/11/28/gs-breaks-ground-on-12gw-ai-data-center-in-donghae)
 
+## 2. 台积电推出 AI Design Kit，让 AI 智能体直接做芯片物理设计
+
