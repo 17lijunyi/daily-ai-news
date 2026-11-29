@@ -14,3 +14,5 @@ GS 集团 11 月 28 日在江原道东海市北坪第二综合产业园区为东
 
 **来源**：[Chip Dispatch](https://chipdispatch.com/articles/tsmc-unveils-ai-design-kit-to-automate-chip-design-at-a14)
 
+## 3. 富士康发布 FoxBrain v2.1：310 亿参数模型可跑在单台 AI 服务器上
+
