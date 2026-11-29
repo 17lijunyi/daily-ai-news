@@ -20,3 +20,5 @@ GS 集团 11 月 28 日在江原道东海市北坪第二综合产业园区为东
 
 **来源**：[The Tech Data](https://thetechdata.com/hon-hai-research-institutes-foxbrain-achieves-second-place-ranking-in-taiwans-sovereign-ai-evaluation/)
 
+## 4. Mediwhale 视网膜 AI 心脏风险工具获 FDA 510(k) 许可
+
