@@ -22,3 +22,5 @@ Stripe 首席经济学家披露的数据显示，黑色星期五成为 AI 购物
 
 ## 4. OpenAI 今日关闭 Agent Builder、Evals 与 v1/prompts
 
+按 OpenAI 废弃页面，三项开发者工具于 11 月 30 日正式停用，通知早在 6 月 3 日就已发出：可视化搭建工具 Agent Builder 建议改用 Agents SDK 或 ChatGPT 工作区智能体，Evals 评估平台改用 Promptfoo，v1/prompts 可复用提示词接口则需把提示词放进应用代码。Agent Builder 去年 10 月才随 AgentKit 推出，上线仅约 14 个月即告退场。
+
