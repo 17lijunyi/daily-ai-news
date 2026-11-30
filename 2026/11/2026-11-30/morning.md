@@ -32,3 +32,5 @@ Stripe 首席经济学家披露的数据显示，黑色星期五成为 AI 购物
 
 **来源**：[Malpass](https://malpass.co/top-ai-stories-2026-11-29/)
 
+## 6. 英伟达叫停向东南亚四国发运 AI 服务器
+
