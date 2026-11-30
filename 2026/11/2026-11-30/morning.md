@@ -12,3 +12,5 @@
 
 英国下议院商业、创新、科学与贸易委员会主席利亚姆·伯恩 11 月 27 日致信 Anthropic，要求提供 METR 关于 AI 加速其研发评估的完整未删节版，并解释每一处删节的理由，12 月 4 日前回复。METR 称 Anthropic 在 11 月 5 日的公开版中删掉了多数最关键的证据；评估估计 Anthropic 模型能力提升速度约为 2024 年 3 月至 2025 年 10 月期间的两倍，且未来一年看不到明显瓶颈。
 
+**来源**：[Dealroom](https://dealroom.co/news/176916-uk-mps-give-anthropic-until-december-4-to-unredact-metr-s-ai-acceleratio/)
+
