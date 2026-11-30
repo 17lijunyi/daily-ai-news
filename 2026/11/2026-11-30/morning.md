@@ -8,3 +8,5 @@
 
 **来源**：[华尔街日报](https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e)
 
+## 2. 英国议会要求 Anthropic 交出 METR 评估未删节版，12 月 4 日前回复
+
