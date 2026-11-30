@@ -6,3 +6,5 @@
 
 据《华尔街日报》报道，两家马斯克旗下公司正在讨论全股票合并，可能在年底或明年初达成协议，合并后总估值约 3.4 万亿美元，或成史上最大一笔企业并购。合并旨在整合 AI 模型、定制芯片与数据中心业务，双方已成立独立董事特别委员会推进谈判，马斯克本人回避参与，换股比例是目前关键未决事项。
 
+**来源**：[华尔街日报](https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e)
+
