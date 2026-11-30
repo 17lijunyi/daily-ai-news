@@ -26,3 +26,5 @@ Stripe 首席经济学家披露的数据显示，黑色星期五成为 AI 购物
 
 **来源**：[DotsBot](https://dotsbot.co/news/openai-agent-builder-evals-prompts-shutdown-november-30)
 
+## 5. 马斯克：谷歌有意再租 SpaceX 算力，现有协议每月 9.2 亿美元
+
