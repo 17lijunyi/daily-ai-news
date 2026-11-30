@@ -14,3 +14,5 @@
 
 **来源**：[Dealroom](https://dealroom.co/news/176916-uk-mps-give-anthropic-until-december-4-to-unredact-metr-s-ai-acceleratio/)
 
+## 3. Stripe：黑五 AI 购物智能体交易量创纪录，个别订单超 1 万美元
+
