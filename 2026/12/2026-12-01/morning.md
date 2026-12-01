@@ -28,3 +28,5 @@ Anthropic CEO 达里奥·阿莫迪 11 月 30 日发表长文《我们必须给�
 
 ## 5. OpenAI 今日停用三款旧图像模型，谷歌 Gemini 2.5 同步改道
 
+按 OpenAI 官方废弃页面，三款图像模型 gpt-image-1-mini、gpt-image-1.5 与 chatgpt-image-latest 于 12 月 1 日正式停用，调用这些模型标识的请求将不再被接受，官方推荐的替代品为 gpt-image-2.6-sunburst 或 gpt-image-2.6-flare，停用通知早在 6 月 2 日就已发出。同日，谷歌 Gemini API 也开始把对 Gemini 2.5 Pro 与 2.5 Flash 的请求改道至更新的模型。这是三大厂商 11 月 30 日至 12 月 15 日集中退役潮的一部分，涉及 13 个模型与 API 功能，其中 12 月 11 日 OpenAI 还将下线 GPT-5、o3 等多款模型，开发者需尽快完成迁移。
+
