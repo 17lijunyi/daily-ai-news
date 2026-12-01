@@ -18,3 +18,7 @@ Anthropic CEO 达里奥·阿莫迪 11 月 30 日发表长文《我们必须给�
 
 英伟达 11 月 30 日宣布全面升级出口管制与国家安全合规体系：美国境外的专业 GPU 云服务商（neocloud）须部署 Fleet Intelligence 工具，核验芯片标识与物理位置，数据可供美国商务部审计；该工具已覆盖 10 万多块数据中心 GPU。公司同时新设首席合规官等三个高管职位，首席安全官改为直接向 CEO 汇报。这一宣布正值黄仁勋 12 月 1 日赴众议院外交、情报与美中战略竞争三个委员会闭门作证，总法律顾问 12 月 2 日亦将接受质询，12 月 3 日黄仁勋还将公开出席参议院银行委员会听证会，背景是美方调查先进芯片是否经新加坡数据中心提供商 Megaspeed 流向中国。
 
+**来源**：[TechTimes](https://www.techtimes.com/articles/331793/20261130/nvidia-chip-tracking-shows-where-gpus-sit-not-who-rents-them-before-jensen-huangs-senate-hearing.htm)
+
+## 4. AWS Quick 推出 AI 原生办公三件套，正面挑战微软 365
+
