@@ -22,3 +22,5 @@ Anthropic CEO 达里奥·阿莫迪 11 月 30 日发表长文《我们必须给�
 
 ## 4. AWS Quick 推出 AI 原生办公三件套，正面挑战微软 365
 
+亚马逊云科技在 11 月 30 日开幕的 re:Invent 大会上发布 Quick Docs、Quick Sheets 与 Quick Slides 三款 AI 原生办公应用，内置于其工作 AI 助手 AWS Quick。与在传统办公软件上外挂 AI 不同，这三款应用从底层就为人机协同设计：AI 智能体可在同一文件里像同事一样工作，做出带修订痕迹的编辑、留言回复、更新数据，并以专属光标显示正在处理的位置；文件可连接 S3、Aurora 等数据源，智能体能据此主动建议修改，所有改动均可追溯。Quick Docs 将于 12 月进入客户预览，表格与幻灯片明年 1 月跟进，均包含在现有 Quick 订阅内，文件可与 Word、Excel、PowerPoint 格式互导。
+
