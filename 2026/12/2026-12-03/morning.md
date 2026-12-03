@@ -32,3 +32,5 @@ OpenAI 宣布 12 月 2 日起把 9 月首发的常驻智能体 Dots 推向全球
 
 **来源**：[Engadget](https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/)
 
+## 6. Anthropic：Claude 智能体审代码找回 11 个历史逻辑漏洞，胜过模糊测试
+
