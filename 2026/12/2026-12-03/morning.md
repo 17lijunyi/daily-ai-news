@@ -14,3 +14,5 @@ OpenAI 宣布 12 月 2 日起把 9 月首发的常驻智能体 Dots 推向全球
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
 
+## 3. 谷歌发布 Gemini 4 Live 与实时翻译，语音首响快三倍多
+
