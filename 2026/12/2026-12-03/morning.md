@@ -16,3 +16,5 @@ OpenAI 宣布 12 月 2 日起把 9 月首发的常驻智能体 Dots 推向全球
 
 ## 3. 谷歌发布 Gemini 4 Live 与实时翻译，语音首响快三倍多
 
+谷歌发布实时音频模型 Gemini 4 Live 和 Gemini 4 Live Translate，首音延迟从 1 秒以上降至 0.39 秒，比前代 Gemini 3.8 Live 快三倍以上，并新增主动视频、自定义语音复制和实时视觉回应等能力。Live Translate 则把 70 多种语言的实时翻译启动时间从 3 秒以上压缩到 2 秒以内，翻译准确度提升并支持自动回声消除；两个模型即日起在 Gemini 应用、Google 翻译和 Google Meet 上线，12 月 10 日上市的谷歌智能眼镜也将搭载。
+
