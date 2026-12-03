@@ -8,3 +8,5 @@
 
 **来源**：[GeekWire](https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/)
 
+## 2. OpenAI 把 Dots 助手下放给 ChatGPT Plus，20 美元档也能用上常驻智能体
+
