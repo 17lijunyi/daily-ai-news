@@ -26,3 +26,5 @@ OpenAI 宣布 12 月 2 日起把 9 月首发的常驻智能体 Dots 推向全球
 
 **来源**：[NVIDIA 新闻中心](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex)
 
+## 5. 黄仁勋在国会闭门质询中承认：部分英伟达芯片被转运至中国
+
