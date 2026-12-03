@@ -12,3 +12,5 @@
 
 OpenAI 宣布 12 月 2 日起把 9 月首发的常驻智能体 Dots 推向全球 ChatGPT Plus 用户，月费从此前的 100 美元 Pro 档降至 20 美元，同时覆盖欧洲经济区、英国和瑞士。Dots 拥有独立的虚拟电脑，可在对话间隙持续工作，调用 Slack、Gmail、Google Drive 等上万个插件，还能通过 1Password 代用户登录网站、通过 ChatGPT Wallet 代为购物；新上线的活动视图可随时查看或叫停正在执行的任务，未来 Dots 还将拥有自己的邮箱地址。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+
