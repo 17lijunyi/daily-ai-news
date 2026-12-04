@@ -6,3 +6,5 @@
 
 12 月 2 日，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 与甲骨文联合发表声明，支持美国政府关于尽快迁移至 NIST 后量子密码（PQC）标准的指引，并承诺协助各组织与政府在全网推进这一变迁。这是 NSA 发布“立即加速”迁移建议后业界的首次集体回应，声明未设合规期限、也未点名具体算法，真正的信号在于八家公司的协同本身。同日，Cloudflare 宣布“Project Quantum Leap”，承诺到 2027 年让全部产品实现后量子化，迁移已从五年规划变成明年的工作。
 
+**来源**：[OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/)
+
