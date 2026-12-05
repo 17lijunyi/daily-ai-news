@@ -18,3 +18,5 @@
 
 谷歌发布 MedGemma 2，称其为面向医疗 AI 开发者的最先进开放模型，基于 Gemma 4 构建，新增原生医疗工具调用与来源 grounding 能力，可在临床监督下协助查询病历、计算临床评分、引用诊疗指南。模型分两个尺寸：26B 混合专家版每次推理仅激活约 40 亿参数，适合医院服务器或私有云；E4B 轻量版则面向手机、平板与笔记本的完全离线使用。MedGemma 2 已上架 Hugging Face、Ollama 等平台，谷歌称初代 MedGemma 在 18 个月内下载量已超 1000 万次。
 
+**来源**：[Google Blog](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)
+
