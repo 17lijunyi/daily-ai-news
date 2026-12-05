@@ -8,3 +8,5 @@
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 
+## 2. 阿里巴巴开源 Qwen4-35B-A3B：35B 总参数、3B 激活、百万上下文
+
