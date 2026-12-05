@@ -30,3 +30,5 @@ Anthropic 发布官方 Terraform provider 公开测试版（v0.1.0），团队�
 
 Anthropic 宣布，Claude 的个人理财功能已向美国全部 Pro、Max 与 Ultra 订阅用户开放测试版，用户可连接自己选择的银行与信用卡账户，用日常语言查询余额、交易与支出构成。该功能为只读访问，Claude 不能转账、理财或投资，账户通过 Plaid 连接，Claude 看不到银行密码，理财中心内的对话不用于模型训练。Anthropic 表示，这是 Claude 向协助处理更大金额决策迈出的第一步，未来希望与持牌专业机构合作。
 
+**来源**：[Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+
