@@ -12,3 +12,5 @@
 
 阿里巴巴发布 Qwen4 系列首个开源小模型 Qwen4-35B-A3B，采用原生多模态混合专家架构，总参数 350 亿、每步激活 30 亿，原生支持 100 万 token 上下文，以 Apache 2.0 协议开放权重。模型权重已上架 Hugging Face 与 ModelScope，官方称其在 Artificial Analysis 智能指数上取得 25 分，是 1500 亿参数以下模型中的最高分。Qwen4 架构混合线性注意力与稀疏注意力，长序列推理更快、缓存占用更低，量化版本可在单块 GPU 上运行。
 
+**来源**：[Hugging Face](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
