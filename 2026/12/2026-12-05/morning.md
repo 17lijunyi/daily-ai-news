@@ -22,3 +22,5 @@
 
 ## 4. Anthropic 发布 Terraform provider 公开测试版，Claude 资源可按代码管理
 
+Anthropic 发布官方 Terraform provider 公开测试版（v0.1.0），团队可用 Terraform 配置文件管理 Claude 组织资源与 Claude Managed Agents：工作区、成员、服务账号、密钥，以及智能体、环境、保险库、Skills 与记忆库等，均可像基础设施一样做版本控制与评审。provider 通过 Terraform Registry 以 anthropics/anthropic 地址安装，需 Terraform 1.0 以上版本与 ant CLI，测试期间资源类型与参数仍可能变更。Anthropic 提醒，务必只从官方地址安装，第三方地址的 provider 可能读取企业凭证。
+
