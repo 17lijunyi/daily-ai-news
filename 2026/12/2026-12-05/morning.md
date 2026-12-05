@@ -26,3 +26,5 @@ Anthropic 发布官方 Terraform provider 公开测试版（v0.1.0），团队�
 
 **来源**：[GitHub](https://github.com/anthropics/terraform-provider-anthropic)
 
+## 5. Claude 个人理财功能向美国全部 Pro、Max 与 Ultra 用户开放测试版
+
