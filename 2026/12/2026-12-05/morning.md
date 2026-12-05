@@ -14,3 +14,5 @@
 
 **来源**：[Hugging Face](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 
+## 3. 谷歌发布医疗开放模型 MedGemma 2，覆盖服务器与离线设备
+
