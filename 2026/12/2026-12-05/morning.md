@@ -20,3 +20,5 @@
 
 **来源**：[Google Blog](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)
 
+## 4. Anthropic 发布 Terraform provider 公开测试版，Claude 资源可按代码管理
+
