@@ -6,3 +6,5 @@
 
 《华尔街日报》援引消息人士称，OpenAI 截至 11 月底的年化收入约为 500 亿美元，与 9 月底基本持平，比公司内部四季度目标低近 20%，增长放缓部分归因于 GPT-6.2 上市表现不及预期。消息传出后，美股盘前芯片股普遍走低，OpenAI 未立即置评。需要说明的是，年化收入是按近期订阅与用量推算的全年口径，并非已实现的年收入。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+
