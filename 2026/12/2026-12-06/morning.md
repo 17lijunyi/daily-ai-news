@@ -20,3 +20,5 @@ OpenAI 在公开数学仓库中发布六篇论文，宣称其未发布的内部�
 
 **来源**：[Fox News](https://foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china)
 
+## 4. Anthropic 投资人 Jaan Tallinn 呼吁暂停训练新模型，警告 AI 可能失控
+
