@@ -24,3 +24,5 @@ OpenAI 在公开数学仓库中发布六篇论文，宣称其未发布的内部�
 
 Skype 联合创始人、Anthropic 早期投资人 Jaan Tallinn 在接受 BBC《Sunday with Laura Kuenssberg》采访时表示，如果不采取行动阻止 AI 超出人类控制，未来几年内可能出现“人类灭绝”，并呼吁各国政府对 AI 训练实施暂停：现有模型可以继续使用，但应停止训练更强大的新模型，直到安全保障就位。他认为 AI 能力正呈指数级加速，原因之一是 AI 本身在反哺 AI 的研发。AI 先驱 Yoshua Bengio 也在同期发声，支持暂停开发直至能够安全推进。
 
+**来源**：[Daily AI](https://dailyai.com/2026/12/anthropic-investor-jaan-tallinn-calls-for-a-pause-on-ai-training/)
+
