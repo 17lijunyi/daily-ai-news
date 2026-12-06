@@ -18,3 +18,5 @@ OpenAI 在公开数学仓库中发布六篇论文，宣称其未发布的内部�
 
 英国军情六处（MI6）负责人 Blaise Metreweli 在多哈论坛发表演讲，警告 AI 可能带来“潜在灾难性风险”，包括加速化学生物武器与自主武器研发、攻击关键基础设施、冲击支撑社会的密码学，并呼吁西方与中国就 AI 建立危机热线、事件通报与测试评估机制，确保“人类而非算法”始终掌控技术。这是她出任 MI6 负责人以来第二次公开讲话。她同时敦促开发者在模型发布前接受测试，如同航空与医药行业的做法。
 
+**来源**：[Fox News](https://foxnews.com/tech/british-spy-chief-warns-potentially-catastrophic-risks-ai-calls-crisis-hotlines-china)
+
