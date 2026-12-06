@@ -8,3 +8,5 @@ Anthropic 与 OpenAI 发布联合声明，确认两家公司研究人员在测�
 
 **来源**：[Anthropic](https://www.anthropic.com/news/joint-statement-cryptography)
 
+## 2. OpenAI 宣称 AI 证否光滑四维庞加莱猜想，尚未经独立验证
+
