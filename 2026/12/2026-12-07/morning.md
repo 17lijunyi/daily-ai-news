@@ -24,3 +24,5 @@
 
 第 40 届神经信息处理系统大会（NeurIPS 2026）12 月 6 日在悉尼国际会议中心开幕，将持续至 12 月 12 日。这是该会议首次同时在三个城市举办：悉尼为主会场，亚特兰大与巴黎分会场于 12 月 9 日至 13 日举行。本届大会为期一周，涵盖教程、主会报告与研讨会，议题包括自主研究与智能体系统、机器人与世界模型、AI for Science、健康与天气预测等。
 
+**来源**：[Google Research](https://research.google/conferences-and-events/google-at-neurips-2026-sydney/)
+
