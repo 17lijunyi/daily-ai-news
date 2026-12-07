@@ -14,3 +14,5 @@
 
 **来源**：[iClarified](https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman)
 
+## 3. 英国商业大臣拒绝为前沿 AI 单独立法，称可能断了英国获取顶尖模型之路
+
