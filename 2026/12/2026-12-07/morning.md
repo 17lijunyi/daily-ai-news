@@ -18,3 +18,7 @@
 
 英国商业贸易大臣 Jonathan Reynolds 12 月 6 日在 BBC《Sunday with Laura Kuenssberg》节目中表示，单独立法管制人工智能将“适得其反”，因为英国依赖海外（主要是美国）开发的前沿模型，立法可能让英国失去获取这些模型的机会。他同时表示管控仍应到位，只是应由 Ofcom、信息专员办公室等现有监管机构负责，而非新增一层法律。此前一周，包括军情六处负责人在内的多方人士警告 AI 风险并呼吁加强约束；英国目前尚无专门的 AI 法律。
 
+**来源**：[Crypto Briefing](https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/)
+
+## 4. NeurIPS 2026 在悉尼开幕，首次横跨悉尼、亚特兰大、巴黎三地
+
