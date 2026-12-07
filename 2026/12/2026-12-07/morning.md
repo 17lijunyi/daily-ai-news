@@ -32,3 +32,5 @@
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
 
+## 6. 台湾经济部：正与美方合作调查 AI 服务器转运，研议扩大出口管制
+
