@@ -8,3 +8,5 @@
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
 
+## 2. 曝苹果内部讨论建 AI 智能体应用商店，下载应用可顺带装上配套智能体
+
