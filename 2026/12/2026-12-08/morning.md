@@ -32,3 +32,7 @@ Meta FAIR 与四所大学联合开源了 Mini-Frontier-Lab，这是一套 29 项
 
 **来源**：[AI Weekly](https://aiweekly.co/alerts/metas-mini-frontier-lab-top-coding-agent-clears-just-34)
 
+## 6. DatologyAI 完成 1 亿美元 B 轮融资，估值达 10 亿美元
+
+AI 初创公司 DatologyAI 宣布完成 1 亿美元 B 轮融资，投后估值达到 10 亿美元。本轮由 Bain Capital Ventures 与 New Enterprise Associates 共同领投。
+
