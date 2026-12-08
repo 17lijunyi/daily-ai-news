@@ -26,3 +26,5 @@ GitHub 宣布，在独立评测机构 Artificial Analysis 的编程智能体指�
 
 **来源**：[GitHub Blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
 
+## 5. Meta FAIR 开源 Mini-Frontier-Lab，顶级智能体仅通过 3.4%
+
