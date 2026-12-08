@@ -22,3 +22,7 @@ Meta 宣布，个人 AI 智能体 Muse 于 12 月 7 日在欧盟上线，覆盖 
 
 ## 4. GitHub Copilot Fusion Max 登顶编程智能体榜，成本约对手三分之一
 
+GitHub 宣布，在独立评测机构 Artificial Analysis 的编程智能体指数 v2.1 中，Copilot Fusion Max 以 60 分位列 17 个智能体之首，平均每任务 API 成本 4.13 美元，约为 Claude Code 搭配 Claude Opus 5.5（最高档）的三分之一。Fusion Max 在 Terminal-Bench 4.1 上取得 71.2% 的解决率，领先 Opus 5.5 与 Fable 5.2 约 5.4 个百分点。Fusion 是 GitHub 的多模型路由系统，会按任务在不同模型间分配工作，现已在全部 Copilot 方案中全面可用。
+
+**来源**：[GitHub Blog](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+
