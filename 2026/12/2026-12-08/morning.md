@@ -12,3 +12,5 @@
 
 据彭博社报道，英伟达、微软、OpenAI 与生产力工具公司 Notion 正组建一个名为 Interoperable Context 的联盟，推动不同 AI 智能体之间交换数据与上下文。四家公司已发出联名信邀请其他公司加入，并承诺扩大对 Anthropic 的 MCP、谷歌的 Agent2Agent 等现有互操作标准的支持。联盟的背景是各家智能体大多各自为政、难以跨工具协作；不加入的厂商也可通过 API 改善兼容性。
 
+**来源**：[Reuters](https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/)
+
