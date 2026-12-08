@@ -18,3 +18,7 @@
 
 Meta 宣布，个人 AI 智能体 Muse 于 12 月 7 日在欧盟上线，覆盖 27 个成员国，面向 18 岁及以上用户，可在 iOS、Android、muse.ai 以及 WhatsApp 中使用。Muse 由 Meta 超级智能实验室的首个模型 Muse Spark 驱动，可跨联网应用与网站代办订票、填表、发邮件等任务，并在需要时征求用户确认。欧盟版还接入了本地购物与旅行等合作伙伴服务，未来数月将登陆 Meta 的 AI 眼镜。
 
+**来源**：[Meta Newsroom](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)
+
+## 4. GitHub Copilot Fusion Max 登顶编程智能体榜，成本约对手三分之一
+
