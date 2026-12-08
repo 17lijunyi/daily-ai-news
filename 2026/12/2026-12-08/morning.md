@@ -28,3 +28,7 @@ GitHub 宣布，在独立评测机构 Artificial Analysis 的编程智能体指�
 
 ## 5. Meta FAIR 开源 Mini-Frontier-Lab，顶级智能体仅通过 3.4%
 
+Meta FAIR 与四所大学联合开源了 Mini-Frontier-Lab，这是一套 29 项任务的评测集，用于检验 AI 智能体能否独立完成从预训练到部署的大模型研发工作。结果显示，即便是最好的组合——Claude Fable 5.2 搭配 Claude Code——也只在 58 次试验中 2 次达到专家参考水平，成功率 3.4%。GPT-6.2 Astra 搭配 Codex 在缩小与专家差距上表现最好，平均弥补 43.7% 的差距，表明智能体自主做 AI 研究仍有很大差距。
+
+**来源**：[AI Weekly](https://aiweekly.co/alerts/metas-mini-frontier-lab-top-coding-agent-clears-just-34)
+
