@@ -14,3 +14,7 @@
 
 **来源**：[Reuters](https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/)
 
+## 3. Meta 个人 AI 智能体 Muse 登陆欧盟，覆盖 27 个成员国
+
+Meta 宣布，个人 AI 智能体 Muse 于 12 月 7 日在欧盟上线，覆盖 27 个成员国，面向 18 岁及以上用户，可在 iOS、Android、muse.ai 以及 WhatsApp 中使用。Muse 由 Meta 超级智能实验室的首个模型 Muse Spark 驱动，可跨联网应用与网站代办订票、填表、发邮件等任务，并在需要时征求用户确认。欧盟版还接入了本地购物与旅行等合作伙伴服务，未来数月将登陆 Meta 的 AI 眼镜。
+
