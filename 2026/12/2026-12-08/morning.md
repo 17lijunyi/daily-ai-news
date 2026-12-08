@@ -4,3 +4,7 @@
 
 ## 1. NSA 拟对 AI 密码学研究设限，谷歌、OpenAI 与 Anthropic 已暂停相关工作
 
+据路透社报道，美国国家安全局正考虑对 AI 驱动的密码学研究出台全面限制，包括要求相关研究人员获得政府安全许可、限制商业模型探测加密弱点，以及重大发现须先交 NSA 审阅。谷歌、OpenAI 与 Anthropic 已应 NSA 要求暂停了用 AI 寻找加密漏洞的研究，其中 Anthropic 自 10 月起停摆，谷歌 11 月停滞。此前两家实验室披露，其未发布模型在测试中发现了现行互联网加密的数学弱点，NSA 随后警告相关发现对部分系统构成“重大威胁”。
+
+**来源**：[CoinDesk](https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request)
+
