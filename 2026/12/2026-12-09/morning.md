@@ -8,3 +8,5 @@
 
 **来源**：[TechXplore（法新社）](https://techxplore.com/news/2026-12-openai-anthropic-unveil-ai-speedometers.html)
 
+## 2. 《纽约时报》起诉 SpaceXAI，指控 Grok 用其版权作品训练
+
