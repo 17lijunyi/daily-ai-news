@@ -32,3 +32,5 @@ Meta 12 月 8 日发布 Muse Ember 1.1，这是其最小的 Muse 模型的新版
 
 **来源**：[InfoQ](https://www.infoq.com/news/2026/12/openai-performance-factory/)
 
+## 6. 谷歌将 Gemini Decisions API 各付费档限速提高至原来的三倍
+
