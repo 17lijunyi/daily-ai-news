@@ -14,3 +14,5 @@
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)
 
+## 3. Anthropic 发文拆解智能体“脚手架”反模式，Claude Code 系统提示词已砍超 80%
+
