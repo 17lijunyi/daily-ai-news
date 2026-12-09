@@ -26,3 +26,5 @@ Meta 12 月 8 日发布 Muse Ember 1.1，这是其最小的 Muse 模型的新版
 
 **来源**：[Meta（研究博客）](https://research.meta.ai/blog/muse-ember-1-1)
 
+## 5. OpenAI 披露 Performance Factory，Codex 智能体三个多月排查 1700 多起 ChatGPT 性能回退
+
