@@ -24,3 +24,5 @@ Anthropic 12 月 8 日在 claude.dev 发表《Unhobbling agent harnesses》，�
 
 Meta 12 月 8 日发布 Muse Ember 1.1，这是其最小的 Muse 模型的新版本，面向智能体内的重复性工作：输入与输出价格各降 30%，缓存输入降价 50%，并取消了长上下文附加费，Meta 称每任务成本约为上一代的一半。在 Artificial Analysis 指数上，Ember 1.1 得分 41 分，高于上一代的 36 分，但独立测试也发现其幻觉率从 17.4% 升至 24.2%。新模型即日起在 Muse Code 与 Meta Model API 上线，12 月 15 日前免费。
 
+**来源**：[Meta（研究博客）](https://research.meta.ai/blog/muse-ember-1-1)
+
