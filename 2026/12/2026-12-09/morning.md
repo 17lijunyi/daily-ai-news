@@ -30,3 +30,5 @@ Meta 12 月 8 日发布 Muse Ember 1.1，这是其最小的 Muse 模型的新版
 
 据 InfoQ 12 月 8 日报道，OpenAI 披露了内部系统 Performance Factory：ChatGPT 出现性能告警后，云端 Codex 智能体会自动展开调查、定位根因、提交修复方案，并在上线后验证性能是否恢复基线，工程师保留对修复的审核权。该系统的回归工作流运行三个多月来，已跟踪 1700 多起调查、找到 600 多个根因；人工抽查 100 条根因建议，70% 被评为准确。
 
+**来源**：[InfoQ](https://www.infoq.com/news/2026/12/openai-performance-factory/)
+
