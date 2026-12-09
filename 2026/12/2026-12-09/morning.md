@@ -12,3 +12,5 @@
 
 《纽约时报》12 月 8 日向美国旧金山联邦法院起诉 SpaceXAI，指控其在未经许可的情况下用该报的版权作品训练并运行聊天机器人 Grok。诉状称，生成式 AI 与独立新闻并非互斥，Grok 提供新闻类服务恰恰依赖复制人类记者创作的原创内容；该报此前已对 OpenAI、微软与 Perplexity 提起类似诉讼。SpaceXAI 尚未作出回应。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/)
+
