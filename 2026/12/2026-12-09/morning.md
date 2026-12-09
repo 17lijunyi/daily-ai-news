@@ -34,3 +34,5 @@ Meta 12 月 8 日发布 Muse Ember 1.1，这是其最小的 Muse 模型的新版
 
 ## 6. 谷歌将 Gemini Decisions API 各付费档限速提高至原来的三倍
 
+据 The New Stack 12 月 8 日报道，谷歌已把 Gemini Decisions API 各付费档的调用限速提高到原来的三倍。此前有开发者反映，Tier 1 的限速把一套 52 秒的评测拉长到 15 分钟，谷歌 DeepMind 的 Logan Kilpatrick 随后在 X 上承诺放宽额度。新限速覆盖全部付费档，其他 Gemini 模型的限速不变。
+
