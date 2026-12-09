@@ -6,3 +6,5 @@
 
 法新社 12 月 8 日报道，OpenAI 与 Anthropic 首次公开了各自模型的预训练损失曲线等进展数据，被比作前沿 AI 的“速度表”，但双方对衡量单位与何时放缓开发的阈值各执一词：Anthropic 认为 OpenAI 以困惑度为核心的指标容易被操纵，且两家测算方法不同、数字无法直接比较。两家实验室此前都曾因安全事件短暂放缓训练，OpenAI 暂停了 8、9 月的部分训练，Anthropic 则把下一轮训练推迟到明年 1 月，但双方都没有停止发布模型；谷歌尚未披露任何同类指标。
 
+**来源**：[TechXplore（法新社）](https://techxplore.com/news/2026-12-openai-anthropic-unveil-ai-speedometers.html)
+
