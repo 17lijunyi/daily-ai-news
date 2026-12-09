@@ -18,3 +18,7 @@
 
 Anthropic 12 月 8 日在 claude.dev 发表《Unhobbling agent harnesses》，指出随着模型变强，过去为弥补模型短板加上的提示词与流程结构反而成了负担：在换用 Opus 5 与 Fable 5 系列模型后，Claude Code 团队删掉了 80% 以上的系统提示词，编码评测成绩没有可测量的下降。文章列出 9 类反模式，并随附 harness-audit 与 prompt-audit 两条审计命令，帮开发者找出为旧模型写的脚手架。
 
+**来源**：[Anthropic（claude.dev）](https://claude.dev/blog/unhobbling-agent-harnesses)
+
+## 4. Meta 发布 Muse Ember 1.1，小模型降价 30%，每任务成本约减半
+
