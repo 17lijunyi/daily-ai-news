@@ -26,3 +26,5 @@ Anthropic 对齐科学团队于 12 月 9 日发表长文指出，模型的部分
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
 
+## 5. OpenAI 联手 Moonshot，为 ChatGPT 加上暴力内容早期干预
+
