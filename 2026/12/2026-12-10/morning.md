@@ -32,3 +32,5 @@ OpenAI 于 12 月 9 日宣布与在线安全组织 Moonshot 合作，在 ChatGPT
 
 **来源**：[Crypto Briefing](https://cryptobriefing.com/openai-chatgpt-violence-warnings-moonshot/)
 
+## 6. 《华盛顿邮报》：CIA 正向美国 AI 公司分享涉华 AI 机密情报
+
