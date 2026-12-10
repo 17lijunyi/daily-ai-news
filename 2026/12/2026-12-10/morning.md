@@ -8,3 +8,5 @@
 
 **来源**：[Google 官方博客](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)
 
+## 2. OpenAI 首次公布单次 ChatGPT 查询的能耗与水耗实测数据
+
