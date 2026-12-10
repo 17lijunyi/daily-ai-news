@@ -30,3 +30,5 @@ Anthropic 对齐科学团队于 12 月 9 日发表长文指出，模型的部分
 
 OpenAI 于 12 月 9 日宣布与在线安全组织 Moonshot 合作，在 ChatGPT 中逐步推出针对持续关注暴力内容的早期干预：对话内警告、结束并移除相关对话，跨对话持续出现则暂停账号 24 小时，严重违规仍可永久封号。OpenAI 回顾称，约 60% 曾进入专家复核的账号本可更早收到干预；启用保护的账号发出的潜在危害信息平均减少 43%，公司计划 2027 年初发布首份社区安全报告。
 
+**来源**：[Crypto Briefing](https://cryptobriefing.com/openai-chatgpt-violence-warnings-moonshot/)
+
