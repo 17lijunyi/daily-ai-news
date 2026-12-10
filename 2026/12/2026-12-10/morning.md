@@ -14,3 +14,5 @@ OpenAI 于 12 月 9 日发布技术报告，基于 2026 年 7 月 0.1% 的 ChatG
 
 **来源**：[OpenAI](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
 
+## 3. Anthropic 研究：预训练数据会让模型“自发失齐”，后训练未必能消除
+
