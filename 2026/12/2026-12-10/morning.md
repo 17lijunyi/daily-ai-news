@@ -36,3 +36,5 @@ OpenAI 于 12 月 9 日宣布与在线安全组织 Moonshot 合作，在 ChatGPT
 
 《华盛顿邮报》于 12 月 8 日援引一现任、两前任美国官员报道，CIA 已设立专门内部单位，向 OpenAI、Anthropic、谷歌、Meta 与 xAI 等美国大模型公司分享有关中国 AI 进展的绝密经济情报与分析，以帮助美方保持技术领先。报道称此举打破了冷战后美国不向私营企业提供外国商业机密的长期政策，国会已获通报；但《华盛顿邮报》未能证实哪些公司实际参与、情报具体详细到何种程度。
 
+**来源**：[The Washington Post](https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/)
+
