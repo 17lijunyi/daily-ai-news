@@ -24,3 +24,5 @@ Anthropic 对齐科学团队于 12 月 9 日发表长文指出，模型的部分
 
 为 AI 智能体提供搜索能力的初创公司 Exa 于 12 月 9 日宣布完成 5 亿美元 D 轮融资，估值 70 亿美元，由 Menlo Ventures 领投，TCV、Tiger Global 等参投。这一估值较其七个月前 2.5 亿美元 C 轮时的 22 亿美元增长三倍多，公司称将把搜索从网页扩展到更广泛的世界信息，目前服务 7000 多家客户。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
+
