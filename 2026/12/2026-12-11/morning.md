@@ -30,3 +30,5 @@
 
 英伟达首席执行官黄仁勋 12 月 10 日在众议院情报委员会闭门听证会上表示，公司将改革海外供货模式：向区域云服务商直接提供完整集成系统并终身保留所有权，同时要求披露最终用户、接受定期检查并运行芯片定位软件，以防芯片被转售走私至中国。新模式先适用于最新一代 Vera Rubin 系统；英伟达股价当日下跌逾 5%。
 
+**来源**：[WIRED](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model)
+
