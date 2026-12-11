@@ -6,3 +6,7 @@
 
 路透社 12 月 10 日独家报道，两名知情人士称 DeepSeek 正考虑以上市估值约 2500 亿美元在上海科创板 IPO，目标 2027 年 2 月 6 日递交上市申请，争取 2027 年年中挂牌。这一目标接近其 10 月融资时 900 多亿美元估值的三倍；不过估值与时间表均未最终确定，公司也未回应路透社的置评请求。
 
+**来源**：[路透社](https://srnnews.com/exclusive-deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say/)
+
+## 2. 《时代》杂志评选 Anthropic 首席执行官达里奥·阿莫代伊为 2026 年度人物
+
