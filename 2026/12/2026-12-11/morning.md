@@ -16,3 +16,5 @@
 
 ## 3. 谷歌 DeepMind 发布 Gemini Transcribe 1 与 Transcribe Live 1，语音转写更快更便宜
 
+谷歌 DeepMind 12 月 10 日发布两款语音转写模型：Gemini Transcribe 1 面向批量录音，单次可处理最长 8 小时音频、支持 93 种语言；Transcribe Live 1 面向实时通话与语音智能体，支持 88 种语言。两款模型的词错率分别降至 2.2% 与 2.6% 左右，价格较上一代便宜约三成，已通过 Gemini API 等渠道提供。
+
