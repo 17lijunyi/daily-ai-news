@@ -12,3 +12,7 @@
 
 《时代》杂志 12 月 10 日宣布，Anthropic 联合创始人兼首席执行官达里奥·阿莫代伊当选 2026 年度人物，理由是他开创了一种新型智能，并直言新时代的承诺与风险。Anthropic 于 11 月 19 日以约 1.5 万亿美元估值上市，阿莫代伊也成为第八位单独获此称号的商界领袖。
 
+**来源**：[路透社](https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/)
+
+## 3. 谷歌 DeepMind 发布 Gemini Transcribe 1 与 Transcribe Live 1，语音转写更快更便宜
+
