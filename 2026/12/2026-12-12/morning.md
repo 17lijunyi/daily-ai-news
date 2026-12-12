@@ -24,3 +24,11 @@ Anthropic 于 12 月 10 日宣布，主动式工作智能体 Claude Duet 结束�
 
 美国众议院 12 月 10 日以 197 票对 224 票否决了推进 2027 财年国防授权法案的程序动议，该法案内含 MATCH 法案、AI Overwatch 法案与《芯片安全法案》等对华半导体管制条款，涉及 AI 芯片与制造设备出口许可、芯片追踪及远程算力访问限制。这并非对法案本身的最终表决，但使这些收紧措施在年内通过的前景变得不确定。
 
+**来源**：[Crypto Briefing](https://cryptobriefing.com/congress-stalls-ai-chip-export-bills-ndaa/)
+
+## 5. Mozilla 用 GPT-6 Cyber 三周找出 146 个 Firefox 漏洞，其中 17 个为高危
+
+OpenAI 12 月 11 日发布的客户案例称，Mozilla 围绕 GPT-6 Cyber 搭建智能体工作流，在约三周内对当前 Firefox 代码测试发现 146 个漏洞，其中 17 个为高危；流程结合了模糊测试、可复现崩溃验证与第二个智能体的复核，最终补丁仍由工程师批准。案例未说明这 146 个漏洞中有多少已修复、随哪个版本发布，Mozilla 方面也尚未单独公布这一数字。
+
+**来源**：[i10X News](https://i10x.ai/news/mozilla-gpt-6-cyber-146-firefox-bugs-17-high-two-agent-gates-fix-count-missing)
+
