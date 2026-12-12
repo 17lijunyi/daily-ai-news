@@ -32,3 +32,9 @@ OpenAI 12 月 11 日发布的客户案例称，Mozilla 围绕 GPT-6 Cyber 搭建
 
 **来源**：[i10X News](https://i10x.ai/news/mozilla-gpt-6-cyber-146-firefox-bugs-17-high-two-agent-gates-fix-count-missing)
 
+## 6. 谷歌 DeepMind 发布 CANOS-PST 与 CANOS-Switch，用 AI 缓解电网拥堵
+
+谷歌 DeepMind 于 12 月 11 日发布两款电网模型 CANOS-PST 与 CANOS-Switch，将图神经网络与可微分潮流求解器结合，分别优化移相变压器设置与变电站开关配置，把电力从过载线路上疏导开。在含 1000 多座变电站的仿真网络中，两者分别把线路过载减少 31% 与 21%，速度比传统优化方法快两到三个数量级；不过目前仍处研究阶段，进入调度控制室前还需专家评估与离线测试。
+
+**来源**：[Crypto Briefing](https://cryptobriefing.com/deepmind-canos-ai-power-grid-congestion/)
+
