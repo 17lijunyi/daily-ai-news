@@ -12,3 +12,5 @@ OpenAI 于 12 月 12 日向其公开数学仓库新增 12 篇由未公开内部�
 
 Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规定，个人智能体 Instinct 宣布自 12 月 14 日起在美国、印度等多数市场停止通过 WhatsApp 提供服务，仅在监管机构介入的欧洲、巴西与土耳其保留。Meta 确认通用 AI 助手不得使用该 API，但未对具体日期置评；企业用 AI 服务自家客户的客服机器人不受影响。
 
+**来源**：[FreshSynapse](https://freshsynapse.com/articles/meta-bars-rival-ai-assistants-whatsapp-2026-12-13/)
+
