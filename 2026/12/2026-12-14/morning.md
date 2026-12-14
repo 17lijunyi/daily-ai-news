@@ -8,3 +8,5 @@ OpenAI 于 12 月 12 日向其公开数学仓库新增 12 篇由未公开内部�
 
 **来源**：[Neural Brew](https://neuralbrew.ai/en/articles/2026/12/openai-extended-riemann-hypothesis-lean-proof-independent-checks/)
 
+## 2. Meta 自 12 月 14 日起在多数市场封禁 WhatsApp 上的第三方通用 AI 助手
+
