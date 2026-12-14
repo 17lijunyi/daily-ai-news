@@ -26,3 +26,5 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 **来源**：[Sulat News](https://news.sulat.com/2026/12/13/cryptographers-open-letter/)
 
+## 5. 英伟达开源 Nanolize：让编码智能体把代码仓库从零重写、平均缩减 45%
+
