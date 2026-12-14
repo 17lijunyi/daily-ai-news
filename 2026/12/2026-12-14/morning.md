@@ -32,3 +32,5 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 **来源**：[Crypto Briefing](https://cryptobriefing.com/nvidia-nanolize-ai-agents-shrink-codebases/)
 
+## 6. 阿莫代伊：AI 导致人类灭绝的风险远低于 10%，但模型正加速迭代后继者
+
