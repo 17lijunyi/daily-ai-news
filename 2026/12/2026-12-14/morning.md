@@ -14,3 +14,5 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 **来源**：[FreshSynapse](https://freshsynapse.com/articles/meta-bars-rival-ai-assistants-whatsapp-2026-12-13/)
 
+## 3. 《华尔街日报》：OpenAI 11 月几乎所有业务线收入均未达内部目标
+
