@@ -24,3 +24,5 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 包括图灵奖得主 Martin Hellman、Bruce Schneier 等在内的 200 多名密码学研究者签署公开信，要求 Anthropic 与 OpenAI 在狭窄的防滥用保障下，向密码学界开放其最强模型。公开信针对 Anthropic 自 12 月 8 日起禁止用 Claude 开发破解常用密码学新方法的政策，认为限制防御者反而可能让攻击者占得先机；两家公司尚未公开回应。
 
+**来源**：[Sulat News](https://news.sulat.com/2026/12/13/cryptographers-open-letter/)
+
