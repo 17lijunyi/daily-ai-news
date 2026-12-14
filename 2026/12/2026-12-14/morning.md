@@ -30,3 +30,5 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 英伟达研究院发布开源工具 Nanolize，让现有编码智能体按行为规格把代码仓库从零重写成更小的版本，并将写代码的智能体与设计测试的智能体隔离，防止其迎合测试。在九个 Python 仓库的完整重写中，代码量按 token 计平均减少 45.3%，715 项冻结的行为检查全部通过，平均每个仓库耗时约 75 分钟、成本约 127 美元；结果均为作者自测，尚无独立复现。
 
+**来源**：[Crypto Briefing](https://cryptobriefing.com/nvidia-nanolize-ai-agents-shrink-codebases/)
+
