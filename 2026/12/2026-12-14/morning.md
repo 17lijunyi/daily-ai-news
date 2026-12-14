@@ -36,3 +36,5 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 Anthropic 首席执行官达里奥·阿莫代伊在 12 月 13 日播出的 CBS《60 分钟》访谈中表示，AI 导致人类灭绝的概率远低于 10%，但他警告模型如今能让后继模型的开发提速 20% 至 30%。他称 AI 是更复杂、更不可预测的技术，呼吁行业领袖培养对安全的深切关注，并主张为 AI 发展设置速度限制，让人类能看清正在发生什么。
 
+**来源**：[The Apex Wire](https://theapexwire.com/ai/amodei-ai-extinction-risk-much-lower/)
+
