@@ -18,3 +18,7 @@ Meta 开始执行其 WhatsApp Business API 条款中禁止通用 AI 助手的规
 
 《华尔街日报》援引其看到的内部数据报道，OpenAI 11 月从消费者订阅到企业销售几乎所有业务线都落后于第四季度收入目标，其中企业产品落后目标达 42%。当月企业销售环比仅增长 1%、消费者业务增长 6%，整体增速放缓至 3%，报道称这与 GPT-6.2 发布反响平平有关，公司寄望于新发布的 GPT-6.3 Astra 重新提速。
 
+**来源**：[The Wall Street Journal](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98)
+
+## 4. 逾 200 名密码学研究者联名要求 Anthropic 与 OpenAI 开放前沿模型访问
+
