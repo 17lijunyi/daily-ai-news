@@ -12,3 +12,5 @@ DeepSeek 于 12 月 14 日将 V4.1 Flash 更新至 1214 版本，已同步上线
 
 OpenAI 于 12 月 14 日在 ChatGPT Mac 应用中上线 Skydive，用户说话或打字时，它能观看屏幕实时画面并导航应用、输入文字、完成任务。OpenAI 称其默认速度比原有电脑操作功能快 17 倍、最快档达 26 倍；目前面向英国、欧洲经济区和瑞士以外的 Pro 用户及全球 Business Premium 用户开放。
 
+**来源**：[MacRumors](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/)
+
