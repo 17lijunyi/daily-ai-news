@@ -26,3 +26,5 @@ OpenAI 于 12 月 14 日在 ChatGPT Mac 应用中上线 Skydive，用户说话�
 
 **来源**：[DocketQuant](https://docketquant.com/news/meta-project-vellum-book-scanning-ai-lawsuits/)
 
+## 5. Claude 可按描述生成手机主屏小组件，测试版面向付费用户
+
