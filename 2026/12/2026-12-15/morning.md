@@ -22,3 +22,7 @@ OpenAI 于 12 月 14 日在 ChatGPT Mac 应用中上线 Skydive，用户说话�
 
 ## 4. 法庭文件披露 Meta「Project Vellum」：曾计划扫描多达 2000 万册图书
 
+据《政治报》12 月 14 日援引版权诉讼中新解封的内部文件报道，Meta 曾计划在数月内采购并扫描多达 2000 万册纸质书用于 AI 训练，其中一份材料提出以 2000 万至 8000 万美元在一至两周内购入 100 万册。Meta 回应称法院已认定扫描自购纸质书属于合理使用，相关诉讼尚未作出责任认定。
+
+**来源**：[DocketQuant](https://docketquant.com/news/meta-project-vellum-book-scanning-ai-lawsuits/)
+
