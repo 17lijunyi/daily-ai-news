@@ -28,3 +28,7 @@ OpenAI 于 12 月 14 日在 ChatGPT Mac 应用中上线 Skydive，用户说话�
 
 ## 5. Claude 可按描述生成手机主屏小组件，测试版面向付费用户
 
+Anthropic 于 12 月 14 日推出 Claude 自定义主屏小组件测试功能，Pro、Max 与 Ultra 用户用自然语言描述需求即可在 iPhone、iPad 和 Android 上生成小组件。小组件可读取一个已连接应用的数据，通常每 15 至 60 分钟自动刷新，即使 Claude 应用处于关闭状态也能更新，但创建与刷新都会计入用量。
+
+**来源**：[Android Authority](https://mobile.androidauthority.com/claude-widget-generator-3746353/)
+
