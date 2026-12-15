@@ -14,3 +14,7 @@ OpenAI 于 12 月 14 日在 ChatGPT Mac 应用中上线 Skydive，用户说话�
 
 **来源**：[MacRumors](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/)
 
+## 3. 谷歌 Gemini 智能体上线：一条连续对话里主动处理任务
+
+谷歌在 Gemini 应用中新增「Gemini agent」，以一条持续对话承接提问、任务委派和后续跟进，可连接 Gmail、相册、日历与 Drive 等应用，并主动推送晨间简报。该功能先在美国、加拿大、澳大利亚和韩国免费推出，覆盖网页、Android、iOS、macOS 与 Windows，发送消息或付款等重要操作仍需用户确认。
+
