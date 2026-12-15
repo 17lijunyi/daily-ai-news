@@ -4,3 +4,7 @@
 
 ## 1. DeepSeek 发布 V4.1-Flash-1214，并行工具调用与电脑操作能力增强
 
+DeepSeek 于 12 月 14 日将 V4.1 Flash 更新至 1214 版本，已同步上线网页、App 与 API，调用方式和价格保持不变。新版在总输出长度相近的情况下支持并行工具调用，减少等待工具结果的轮次，并针对桌面电脑操作做了专门训练；该模型由英伟达 GPU 与华为昇腾 950DT 联合训练。
+
+**来源**：[DeepSeek API 文档](https://api-docs.deepseek.com/updates/)
+
