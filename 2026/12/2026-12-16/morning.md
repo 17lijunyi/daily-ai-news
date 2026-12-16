@@ -12,3 +12,7 @@
 
 Anthropic 为 Claude Code 开放双向语音对话 Beta，Pro、Max、Ultra 与 Team 订阅者可在桌面端和网页端点击语音按钮口述要开发或修改的内容，Claude 会语音回应并把确认后的需求传给当前编程会话执行。权限批准等敏感操作仍需在屏幕上手动确认，移动端暂不在此次开放范围内。
 
+**来源**：[Crypto Briefing](https://cryptobriefing.com/anthropic-claude-code-beta-voice-conversations/)
+
+## 3. 英伟达开源首款决策模型 Nemotron 3.5 Decision，不生成文本只给概率
+
