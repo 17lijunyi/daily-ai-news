@@ -16,3 +16,9 @@ Anthropic 为 Claude Code 开放双向语音对话 Beta，Pro、Max、Ultra 与 
 
 ## 3. 英伟达开源首款决策模型 Nemotron 3.5 Decision，不生成文本只给概率
 
+英伟达发布 8.49B 参数的开源决策模型 Nemotron 3.5 Decision，权重已上架 Hugging Face（OpenMDW 1.1 许可）。它不生成文本，而是一次读入状态、问题与候选项并返回每个选项的概率，专为智能体的路由、工具调用与安全检查等高频小决策设计；英伟达称其在单卡上中位延迟约 18 毫秒，但也提醒置信度并非校准过的正确率。
+
+**来源**：[VentureBeat](https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision)
+
+## 4. OpenAI 演示「动态奇异机器编程」：GPT-6 Cyber 实时改写漏洞利用
+
