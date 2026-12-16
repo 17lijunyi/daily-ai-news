@@ -22,3 +22,7 @@ Anthropic 为 Claude Code 开放双向语音对话 Beta，Pro、Max、Ultra 与 
 
 ## 4. OpenAI 演示「动态奇异机器编程」：GPT-6 Cyber 实时改写漏洞利用
 
+OpenAI 公布一种让模型在攻击运行时根据目标实时状态动态定制载荷的技术，并在 NGINX HTTP/2 漏洞（CVE-2026-123007）上测试：传统硬编码利用在高负载服务器上每次都失败，而 GPT-6 Cyber 驱动的智能体利用每次都成功实现代码执行，且事先并不知道目标操作系统。F5 已在 NGINX 1.31.9 与 1.30.7 中修复该漏洞；OpenAI 认为，这类能力会让「难以可靠利用」的严重性假设需要重新评估。
+
+**来源**：[OpenAI](https://openai.com/index/dynamic-weird-machine-programming/)
+
