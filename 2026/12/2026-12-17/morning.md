@@ -32,3 +32,5 @@ Replit 宣布收购开源 AI 编程智能体 Cline，称这是其迄今最大的
 
 **来源**：[USA TODAY](https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/)
 
+## 6. 谷歌发布 Gemini Live 1 与全双工语音模型 Gemini Live Duplex 1
+
