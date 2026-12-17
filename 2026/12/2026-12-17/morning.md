@@ -14,3 +14,5 @@
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
 
+## 3. Replit 收购开源编程智能体 Cline，代码继续以 Apache 2.0 开源
+
