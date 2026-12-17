@@ -24,3 +24,5 @@ Replit 宣布收购开源 AI 编程智能体 Cline，称这是其迄今最大的
 
 谷歌同意支付 10 亿美元，与美国联邦贸易委员会（FTC）和解其默认向儿童开启 Gemini 等 AI 功能的指控，这也是儿童在线隐私保护规则下迄今最大一笔罚款。和解要求谷歌允许家长和学校切换到不含 AI 功能的网页搜索模式，家长也可关闭 Gemini。
 
+**来源**：[Reuters](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
+
