@@ -26,3 +26,5 @@ Replit 宣布收购开源 AI 编程智能体 Cline，称这是其迄今最大的
 
 **来源**：[Reuters](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)
 
+## 5. 美国四州检察长起诉多家 AI 公司，要求叫停高风险模型训练与发布
+
