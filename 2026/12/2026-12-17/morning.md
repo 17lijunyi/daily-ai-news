@@ -12,3 +12,5 @@
 
 谷歌 DeepMind 推出专为网络防御打造的前沿模型 Gemini Titanium，覆盖漏洞发现、渗透测试、补丁修复、恶意软件逆向等七类安全工作。谷歌称，五组外部安全研究者在 48 小时测试中借助该模型发现并报告了 100 多个零日漏洞；模型只通过 Fairwind Beacon 层级向关键基础设施运营方、盟友政府及经授权的红队与安全研究机构开放。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+
