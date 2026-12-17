@@ -18,3 +18,7 @@
 
 Replit 宣布收购开源 AI 编程智能体 Cline，称这是其迄今最大的一笔收购，Cline 全体团队即日加入。Cline 下载量超过 1500 万，其本地部署能力将与 Replit 的云端智能体平台互补，让企业自主决定智能体运行位置与所用模型；Cline 继续以 Apache 2.0 许可开源。
 
+**来源**：[Replit](https://replit.com/news/replit-acquires-cline)
+
+## 4. 谷歌与 FTC 达成 10 亿美元和解，学校与家长可用无 AI 版搜索
+
