@@ -30,3 +30,5 @@ Replit 宣布收购开源 AI 编程智能体 Cline，称这是其迄今最大的
 
 肯塔基、新罕布什尔、新墨西哥与罗得岛四州检察长 12 月 16 日在联邦法院起诉 Anthropic、OpenAI、Meta、SpaceX、谷歌及阿里巴巴、DeepSeek、Moonshot AI、Z.ai 等公司。诉方主张前沿 AI 属高风险活动，要求法院阻止高风险模型训练与发布，直至独立审查确认其足够安全。
 
+**来源**：[USA TODAY](https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/)
+
