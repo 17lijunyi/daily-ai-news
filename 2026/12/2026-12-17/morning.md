@@ -36,3 +36,5 @@ Replit 宣布收购开源 AI 编程智能体 Cline，称这是其迄今最大的
 
 谷歌推出两个实时语音模型：Gemini Live 1 面向生产环境的语音智能体，支持 70 多种语言；Gemini Live Duplex 1 是其首款全双工模型，能同时看、听、说，可在对话中主动插话。两者均可在 Google AI Studio 试用并通过 Live Interactions API 构建应用，Gemini Live 1 还将进入 Gemini 应用的移动端。
 
+**来源**：[9to5Google](https://9to5google.com/2026/12/16/gemini-live-duplex-1/)
+
