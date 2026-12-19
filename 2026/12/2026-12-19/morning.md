@@ -12,3 +12,5 @@ OpenAI 的 Skydive 语音计算机操控工具已登陆 Windows，用户可在 C
 
 美国联邦贸易委员会（FTC）与司法部（DOJ）发布政策声明称，同时收购人才与技术的“反向人才收购”仍须按反垄断法申报，未申报可能面临法律行动。两机构表示，此类同时涉及人员与技术的交易正是《哈特-斯科特-罗迪诺反垄断改进法》所要覆盖的资产收购类型。
 
+**来源**：[The Verge](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
+
