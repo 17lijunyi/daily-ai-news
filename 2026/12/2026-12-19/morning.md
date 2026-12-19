@@ -8,3 +8,5 @@ OpenAI 的 Skydive 语音计算机操控工具已登陆 Windows，用户可在 C
 
 **来源**：[The Verge](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
 
+## 2. 美国 FTC 与司法部：反向人才收购须过反垄断审查
+
