@@ -6,3 +6,5 @@
 
 OpenAI 的 Skydive 语音计算机操控工具已登陆 Windows，用户可在 ChatGPT Windows 应用中用语音让其点击、打字和导航界面。该功能此前仅在 Mac 上提供，此次还会在 12 月 19 日至 21 日期间限时向 Plus、Pro 和 Business 用户开放，之后再面向 Enterprise 和 Edu 用户推出。
 
+**来源**：[The Verge](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
+
