@@ -36,3 +36,5 @@ OpenAI 发布 GPT-Live-1.2，称这是其首个能在对话进行中持续观看
 
 摩根大通与富国银行本周发布的分析师报告均给予 Anthropic 增持评级，并预测其到 2031 年年收入可超过 1 万亿美元，其增长假设依赖持续投入数千亿美元算力并越来越多地用 AI 构建更强的自身版本。这与 Anthropic 主张放慢前沿开发节奏的立场形成张力：该公司已将下一代前沿模型的预训练推迟至少六周，并试验在用新训练模型推进能力研究前设置 14 天等待期。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
