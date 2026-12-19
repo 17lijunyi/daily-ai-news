@@ -18,3 +18,7 @@ OpenAI 的 Skydive 语音计算机操控工具已登陆 Windows，用户可在 C
 
 Meta 发布开放权重模型 Muse Glimmer 1.5，参数量为 300 亿，与 8 月发布的初代 Muse Glimmer 相同。Meta 称该模型能提供以往只有数千亿参数模型才能实现的性能，并在智能体与编程能力上取得重大进步。
 
+**来源**：[The Verge](https://www.theverge.com/tech/1059549/meta-announced-a-new-version-of-its-open-weight-model)
+
+## 4. 谷歌发布 Gemini Helium，主打高吞吐低成本
+
