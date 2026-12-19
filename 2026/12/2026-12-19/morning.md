@@ -24,3 +24,5 @@ Meta 发布开放权重模型 Muse Glimmer 1.5，参数量为 300 亿，与 8 �
 
 Google 发布 Gemini 家族新成员 Gemini Helium，定位为面向高吞吐量工作负载的高速度、低成本模型，称其生成速度超过每秒 350 个 token，价格为每百万输入 token 0.05 美元、每百万输出 token 0.25 美元。该模型即日起通过 Gemini API 与 Google AI Studio 提供预览，并已在 Gemini 应用、AI Mode 和 NotebookLM 中上线。
 
+**来源**：[Google 官方博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
