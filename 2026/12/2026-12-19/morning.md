@@ -32,3 +32,5 @@ OpenAI 发布 GPT-Live-1.2，称这是其首个能在对话进行中持续观看
 
 **来源**：[OpenAI](https://openai.com/index/introducing-gpt-live-1-2/)
 
+## 6. Anthropic 想放慢 AI 开发，华尔街却押注加速
+
