@@ -14,3 +14,5 @@ OpenAI 的 Skydive 语音计算机操控工具已登陆 Windows，用户可在 C
 
 **来源**：[The Verge](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
 
+## 3. Meta 发布开放权重模型 Muse Glimmer 1.5
+
