@@ -26,3 +26,5 @@ Google 发布 Gemini 家族新成员 Gemini Helium，定位为面向高吞吐量
 
 **来源**：[Google 官方博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
 
+## 5. OpenAI 发布 GPT-Live-1.2，可在对话中持续看视频
+
