@@ -30,3 +30,5 @@ Google 发布 Gemini 家族新成员 Gemini Helium，定位为面向高吞吐量
 
 OpenAI 发布 GPT-Live-1.2，称这是其首个能在对话进行中持续观看并理解视频的实时模型，可在用户说话时同时处理音频与视频流。该模型已向所有 ChatGPT 用户开放，并通过 Realtime API 提供，定价为每分钟 0.05 美元（音频）和每分钟 0.10 美元（视频）。
 
+**来源**：[OpenAI](https://openai.com/index/introducing-gpt-live-1-2/)
+
