@@ -12,3 +12,5 @@
 
 Anthropic 12 月 18 日宣布，自下一代 Opus 模型起将屏蔽涉及 LLM 预训练数据、tokenizer、模型架构、优化器与 scaling 的研究请求，被屏蔽的工作会在其应用中自动回退到更早的 Claude 模型。Anthropic 还表示自 Claude Fable 5.2 起已调整公开模型的训练方式，使其在 LLM 研发上的提升放缓，目标是让公开模型在这一领域不显著超过 Claude Opus 5.5，而其内部研究模型不受这些限制。
 
+**来源**：[Sulat News](https://news.sulat.com/2026/12/19/anthropic-research-safeguards/)
+
