@@ -8,3 +8,5 @@
 
 **来源**：[极客范](https://www.geekfan.net/news/1220447088.html)
 
+## 2. Anthropic 下一代 Opus 将屏蔽 LLM 预训练研究，内部模型不受限
+
