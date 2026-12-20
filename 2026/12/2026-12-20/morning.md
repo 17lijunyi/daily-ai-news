@@ -14,3 +14,5 @@ Anthropic 12 月 18 日宣布，自下一代 Opus 模型起将屏蔽涉及 LLM �
 
 **来源**：[Sulat News](https://news.sulat.com/2026/12/19/anthropic-research-safeguards/)
 
+## 3. OpenAI 内部研究：研究者对 Codex 最重要决策的识别率仅 51%
+
