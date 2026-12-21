@@ -18,3 +18,7 @@ OpenAI 于 12 月 19 日在公开数学仓库发布四篇由内部模型生成�
 
 安全研究者 Paul Koeck 披露，Google Gemini 的 Punctual 通知订阅曾被误设为公开，未登录用户去掉自身账号过滤后即可实时收到其他用户的对话标题、会话 ID 与伪匿名标识。Google 已于 11 月 19 日修复该漏洞，并通过漏洞奖励计划向其发放 31337 美元赏金，完整提示词与回复未被暴露。
 
+**来源**：[Paul Koeck](https://paul.koeck.dev/writeups/gemini-chat-titles)
+
+## 4. 华为盘古重写三大核心算子并全开源，昇腾上最高加速 3.5 倍
+
