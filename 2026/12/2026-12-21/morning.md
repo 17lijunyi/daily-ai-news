@@ -8,3 +8,5 @@ OpenAI 于 12 月 19 日在公开数学仓库发布四篇由内部模型生成�
 
 **来源**：[Neural Minute](https://www.neuralminute.com/news/openai-bsd-rank-conjecture-proof/)
 
+## 2. 美国参议院一致通过 AI 芯片出口管制打包法案，送交众议院
+
