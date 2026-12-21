@@ -26,3 +26,5 @@ OpenAI 于 12 月 19 日在公开数学仓库发布四篇由内部模型生成�
 
 **来源**：[Token导航](https://www.tokendh.com/news/efb15bbb26)
 
+## 5. Anthropic 限制预训练研究引发反弹升级，屏蔽其流量的工具登顶 HN
+
