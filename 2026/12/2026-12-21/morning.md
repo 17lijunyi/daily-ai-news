@@ -12,3 +12,5 @@ OpenAI 于 12 月 19 日在公开数学仓库发布四篇由内部模型生成�
 
 美国参议院 12 月 20 日一致通过新版 AI 芯片出口管制法案，将 AI Overwatch Act、Chip Security Act 与 Match Act 三项条款打包，拟阻止最强 AI 芯片及芯片制造设备出口至中国、伊朗等对手国家，并要求企业追踪高端芯片位置。法案接下来送交众议院审议。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+
