@@ -32,3 +32,5 @@ Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究后，反弹在 12 月 
 
 **来源**：[The Day's Tech, Sifted](https://sift.yasint.dev/2026-12-20.html)
 
+## 6. Meta 将用 Muse 对话摘要个性化广告，新用户默认开启 Interests
+
