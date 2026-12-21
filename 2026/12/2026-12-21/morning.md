@@ -30,3 +30,5 @@ OpenAI 于 12 月 19 日在公开数学仓库发布四篇由内部模型生成�
 
 Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究后，反弹在 12 月 20 日进一步升级：Cancel Claude 活动、Yann LeCun 的“Declaude”呼吁相继出现，汇总 Anthropic 网络段并提供防火墙规则的开源工具 Robotic 登顶 Hacker News。抗议已从取消订阅蔓延到网站层面封锁 Anthropic 流量。
 
+**来源**：[The Day's Tech, Sifted](https://sift.yasint.dev/2026-12-20.html)
+
