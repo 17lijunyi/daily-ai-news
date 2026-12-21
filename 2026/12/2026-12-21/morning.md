@@ -34,3 +34,5 @@ Anthropic 宣布下一代 Opus 屏蔽 LLM 预训练研究后，反弹在 12 月 
 
 ## 6. Meta 将用 Muse 对话摘要个性化广告，新用户默认开启 Interests
 
+Meta 为其 AI 助手 Muse 新增 Interests 连接器，会把用户对话中的兴趣与购物偏好汇总成摘要，分享给 Facebook 与 Instagram 用于内容与广告个性化，广告用途不早于 2027 年 3 月 31 日。拥有其他 Meta 账号资料的新用户默认开启该功能，用户可在设置中查看、编辑或关闭分享。
+
