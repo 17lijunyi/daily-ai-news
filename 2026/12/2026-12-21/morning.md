@@ -14,3 +14,5 @@ OpenAI 于 12 月 19 日在公开数学仓库发布四篇由内部模型生成�
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
 
+## 3. Gemini 曾免登录实时泄露全球用户对话标题，研究者获 31337 美元赏金
+
