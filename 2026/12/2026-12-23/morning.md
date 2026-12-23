@@ -14,3 +14,7 @@
 
 **来源**：[Reuters](https://wtbx.com/2026/12/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/)
 
+## 3. 月之暗面发布首款 Flash 模型 Kimi K3.2 Flash，1M 上下文
+
+月之暗面 12 月 22 日发布 Kimi 家族首款 Flash 模型 Kimi K3.2 Flash，主打速度与成本效率，具备 100 万 token 上下文并原生支持图片与视频输入。模型当天起陆续上线 Kimi Work、Kimi Code、Kimi.ai 与 Kimi App，API 与开源权重将在未来几周推出，计划定价为每百万 token 输入 2 元、输出 8 元。
+
