@@ -12,3 +12,5 @@
 
 路透 12 月 22 日援引知情人士称，字节跳动、阿里巴巴与腾讯等中国客户已承诺采购逾 200 万颗英特尔 Crescent Island AI 芯片，按每颗 8000 至 11000 美元计价，承诺总额约 160 亿至 220 亿美元，但尚未下达正式订单。英特尔称可年供逾 50 万颗、目标年产 100 万颗，量产预计 2027 年第二季度开始。
 
+**来源**：[Reuters](https://wtbx.com/2026/12/22/exclusive-intel-wins-major-china-ai-chip-commitments-as-nvidia-falters/)
+
