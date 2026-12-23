@@ -28,3 +28,7 @@
 
 ## 5. OpenAI 发布 GPT-6.2 Cyber，仅向审核通过的 Daybreak Red 客户开放
 
+OpenAI 12 月 21 日推出网络安全专用模型 GPT-6.2 Cyber，称其为寻找漏洞利用、修补相关缺陷并红队测试补丁的最强模型，在 ExploitBench Plus 上任意代码执行成功率达 82.7%。该模型仅向部分 Daybreak Red 客户开放，包括通过 Amazon Bedrock 提供，OpenAI 同时扩大 Daybreak Blue 的测试邀请范围。
+
+**来源**：[ForeThreat](https://forethreat.com/news/openai-gpt-6-2-cyber-daybreak-dec-2026/)
+
