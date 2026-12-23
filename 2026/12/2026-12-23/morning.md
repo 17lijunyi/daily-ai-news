@@ -4,3 +4,7 @@
 
 ## 1. 美国众议院 331 比 0 通过 AI 芯片出口管制打包法案，送交总统
 
+美国众议院 12 月 21 日以 331 比 0 通过《2026 年出口管制现代化法案》，此前参议院已一致通过，法案现送交总统特朗普签署。法案打包 AI Overwatch、Chip Security 与 Match 三项条款，拟对最先进 AI 芯片对华出口实施许可与禁令，并要求追踪高端芯片位置、限制通过云服务远程使用受管制芯片。
+
+**来源**：[SignalData](https://signaldata.org/news/house-passes-export-controls-modernization-act-chips/)
+
