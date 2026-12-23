@@ -22,3 +22,7 @@
 
 ## 4. 谷歌 DeepMind 发布实时安全监督智能体，拦截提示注入攻击
 
+谷歌 DeepMind 公布内置安全监督智能体的早期评估结果，该系统在自主智能体执行动作前进行审查，将规则代码、安全工具与选择性 AI 推理结合，常规动作静默放行、检测到的威胁自动拦截、高风险动作暂停等待批准。谷歌称第三方测试中成功提示注入攻击减少近 3 倍，内部工作流近 99% 动作不受打扰，该功能已开始在 Antigravity Auto 模式与 Gemini 应用代码执行中推出。
+
+**来源**：[Google DeepMind](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
+
