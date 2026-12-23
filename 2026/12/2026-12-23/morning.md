@@ -32,3 +32,7 @@ OpenAI 12 月 21 日推出网络安全专用模型 GPT-6.2 Cyber，称其为寻�
 
 **来源**：[ForeThreat](https://forethreat.com/news/openai-gpt-6-2-cyber-daybreak-dec-2026/)
 
+## 6. Mistral 发布 Voxtral 3.1 四款语音模型，进入公开预览
+
+Mistral 12 月 21 日在 API 与 AI Studio 公开预览 Voxtral 3.1 音频模型家族，共四款：两款离线转写、一款亚 500 毫秒实时转写与一款文本转语音模型。离线转写支持 54 种语言、每分钟 0.0035 美元起，语音合成支持 39 种语言与 43 种预设音色，定价为每百万字符 13 美元。
+
