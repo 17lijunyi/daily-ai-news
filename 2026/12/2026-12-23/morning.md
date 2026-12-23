@@ -26,3 +26,5 @@
 
 **来源**：[Google DeepMind](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
 
+## 5. OpenAI 发布 GPT-6.2 Cyber，仅向审核通过的 Daybreak Red 客户开放
+
