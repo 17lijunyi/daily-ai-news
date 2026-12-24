@@ -36,3 +36,5 @@ OpenAI 12 月 22 日更新其安全论证做法，称内部所有涉及模型推
 
 机器人公司 Figure 12 月 22 日公布研究设施 The Loop，400 台人形机器人在仿家庭水槽与洗碗机工位全天候练习洗碗和装载洗碗机。全部机器人每 5 分钟上传成功与失败经验，公司据此微调模型再把更新后的策略无线下发整个机群，形成持续的真机强化学习循环。Figure 称这是同类中最大的机群规模真机强化学习设施，但尚未公布成功率、学习曲线或人工干预比例等效果指标。
 
+**来源**：[Dexerto](https://www.dexerto.com/entertainment/robotics-company-puts-400-humanoid-robots-in-a-warehouse-to-wash-dishes-24-7-3439116/)
+
