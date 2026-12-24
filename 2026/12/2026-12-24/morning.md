@@ -18,3 +18,7 @@
 
 智谱（Z.ai）12 月 23 日在 Hugging Face 公开旗舰模型 GLM-5.4 的开放权重，该模型 11 月 23 日已先在自家产品与 API 上线。GLM-5.4 总参数约 7540 亿、每 token 激活约 320 亿，支持约 100 万 token 上下文，中间 28 层网络被循环执行两次以加深推理。默认 MXFP8 检查点约 780GB，采用自定义 GLM-5.4 许可证，年收入超过 10 亿美元的模型即服务运营商商用前需通过智谱安全审查。
 
+**来源**：[GPUJournal](https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23)
+
+## 4. Sam Altman 提议设立美国联邦 AI 安全机构
+
