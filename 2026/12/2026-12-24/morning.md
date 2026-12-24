@@ -30,3 +30,5 @@ OpenAI 首席执行官 Sam Altman 12 月 23 日公开呼吁美国政府新设联
 
 OpenAI 12 月 22 日更新其安全论证做法，称内部所有涉及模型推理的研究任务现在都必须先有获批的安全论证才能运行。中央系统 Control Room 会自动执行这一要求，并可在整个研究基础设施范围内叫停模型输出；每份论证须回答模型对齐程度、运行环境隔离与监控能力三个问题。OpenAI 同时公开了一份未发布模型 Internal Model 2 前沿训练的脱敏安全论证，并称 9 月至 11 月主线前沿运行中至少记录了 41 次输出暂停。
 
+**来源**：[OpenAI](https://openai.com/index/openai-safety-cases-update/)
+
