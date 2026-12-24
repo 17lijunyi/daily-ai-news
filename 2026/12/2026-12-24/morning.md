@@ -32,3 +32,5 @@ OpenAI 12 月 22 日更新其安全论证做法，称内部所有涉及模型推
 
 **来源**：[OpenAI](https://openai.com/index/openai-safety-cases-update/)
 
+## 6. Figure 启用 400 台人形机器人真机强化学习设施 The Loop
+
