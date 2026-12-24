@@ -8,3 +8,5 @@
 
 **来源**：[METR](https://metr.org/anthropic-control-assessment-dec-2026.pdf)
 
+## 2. 《自然》研究：2025 年学术论文中估计有 12.8 万条 AI 幻觉引用
+
