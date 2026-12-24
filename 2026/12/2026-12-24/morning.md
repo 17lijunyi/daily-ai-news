@@ -24,3 +24,5 @@
 
 OpenAI 首席执行官 Sam Altman 12 月 23 日公开呼吁美国政府新设联邦机构，负责保护公众免受 AI 危害并确保公众能受益于这项技术。他称模型已在一些重要方面比人更聪明，这一质变需要联邦政府介入，新机构应只盯最强实验室与可能造成灾难性危害的系统。Altman 还提出这类系统须遵守共同能力上限并满足安全论证要求，未来机构甚至可能需要限制 AI 相对人类的智能水平。
 
+**来源**：[TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
+
