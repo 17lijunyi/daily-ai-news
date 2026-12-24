@@ -26,3 +26,5 @@ OpenAI 首席执行官 Sam Altman 12 月 23 日公开呼吁美国政府新设联
 
 **来源**：[TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
 
+## 5. OpenAI 要求所有涉及推理的研究任务先有获批安全论证
+
