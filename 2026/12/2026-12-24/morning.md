@@ -12,3 +12,5 @@
 
 康奈尔大学等机构团队 12 月 23 日在《自然》发表研究，核查 arXiv、bioRxiv、SSRN 与 PubMed Central 中约 1.11 亿条参考文献。研究估计仅 2025 年四个数据库就出现 128,193 条指向不存在论文的幻觉引用，该数字自 2022 年底大模型普及后急剧上升。预印本中的虚假引用约 46% 通过同行评审进入正式发表版本，且幻觉引用更倾向于挂名已具声望的男性学者。
 
+**来源**：[Cornell Chronicle](https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations)
+
