@@ -14,3 +14,5 @@
 
 **来源**：[Cornell Chronicle](https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations)
 
+## 3. 智谱开源 GLM-5.4 权重，7540 亿参数循环 Transformer
+
