@@ -32,3 +32,5 @@ Thinking Machines Lab 发布技术博客，披露 Inkling 2 Small 与 Mini 训�
 
 **来源**：[Thinking Machines Lab](https://thinkingmachines.ai/blog/taming-reward-seeking/)
 
+## 6. Anthropic 称其 AI 扫描器已推动修复 21337 个开源漏洞
+
