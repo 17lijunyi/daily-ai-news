@@ -26,3 +26,5 @@ Fireworks 的 DeepSWE v1.1 榜单显示，DeepSeek V4.1 Flash（1214）以 80.0%
 
 **来源**：[Fireworks](https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/deepswe-v1-1)
 
+## 5. Thinking Machines Lab 公开模型「奖励寻求」对齐复盘
+
