@@ -6,3 +6,5 @@
 
 腾讯混元在 Hugging Face 开源 Hy4.1 Flash 及 INT4 量化版，总参数 220B、每 Token 激活约 12B，支持图文输入与 1M 上下文。官方称其将 WorkBuddy 执行框架引入强化学习闭环，强化了幻灯片、文档、表格与前端生成能力。电脑操作方面，其在 OSWorld 2.1 上达到 74.9% 任务成功率，较 Hy4 Flash 提升 6.8 个百分点，vLLM 与 SGLang 首日提供适配。
 
+**来源**：[Hugging Face](https://huggingface.co/tencent/Hy4.1-flash)
+
