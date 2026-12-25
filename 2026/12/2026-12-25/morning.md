@@ -8,3 +8,5 @@
 
 **来源**：[Hugging Face](https://huggingface.co/tencent/Hy4.1-flash)
 
+## 2. Mistral 升级 Vibe 编程 harness，模型不动 Nano 涨 11 分
+
