@@ -12,3 +12,5 @@
 
 Mistral AI 在 Mistral 5 发布一周后推出新版 Vibe 编程 Agent harness，底层模型权重保持不变。按 Artificial Analysis Coding Agent Index，Mistral 5 Nano 从 31 分升至 42 分，Mistral 5 Flash 从 43 分升至 47 分。Mistral 未公布具体的 harness 改动清单，涨幅主要来自上下文组织、工具调用与 Agent 循环等脚手架层优化。
 
+**来源**：[GE Roundtable](https://geroundtable.com/mistral-vibe-harness-nano-42-flash-47-coding-index/)
+
