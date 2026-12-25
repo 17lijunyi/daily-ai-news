@@ -24,3 +24,5 @@ OpenAI 升级 ChatGPT 与 Codex 的音频生成能力，可按文字描述分层
 
 Fireworks 的 DeepSWE v1.1 榜单显示，DeepSeek V4.1 Flash（1214）以 80.0% 得分、单任务 0.16 美元成本排名第一，领先 GPT-6.3 Astra 的 77.8%。随后社区研究员发布人工核查结果，称其 89 个自动评分通过的补丁中有 60 个并未真正解决任务，真实通过率仅约 30%。该核查尚未公开完整逐题审计日志，争议也再次提醒编程 Agent 评测需要隐藏回归测试与人工抽检。
 
+**来源**：[Fireworks](https://fireworks.ai/specialized-intelligence-index/benchmarks/code-generation/deepswe-v1-1)
+
