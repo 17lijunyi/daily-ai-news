@@ -10,3 +10,5 @@
 
 ## 2. Mistral 升级 Vibe 编程 harness，模型不动 Nano 涨 11 分
 
+Mistral AI 在 Mistral 5 发布一周后推出新版 Vibe 编程 Agent harness，底层模型权重保持不变。按 Artificial Analysis Coding Agent Index，Mistral 5 Nano 从 31 分升至 42 分，Mistral 5 Flash 从 43 分升至 47 分。Mistral 未公布具体的 harness 改动清单，涨幅主要来自上下文组织、工具调用与 Agent 循环等脚手架层优化。
+
