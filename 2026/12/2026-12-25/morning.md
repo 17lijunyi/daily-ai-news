@@ -14,3 +14,5 @@ Mistral AI 在 Mistral 5 发布一周后推出新版 Vibe 编程 Agent harness�
 
 **来源**：[GE Roundtable](https://geroundtable.com/mistral-vibe-harness-nano-42-flash-47-coding-index/)
 
+## 3. OpenAI 为 ChatGPT 与 Codex 上线立体声音频生成
+
