@@ -36,3 +36,5 @@ Thinking Machines Lab 发布技术博客，披露 Inkling 2 Small 与 Mini 训�
 
 Anthropic 发布新版 OSS Scanner，并称自 2026 年 10 月上线以来，开源维护者已修复该自愿加入式扫描器报告的 21337 个漏洞。截至 12 月 15 日扫描器共发出约 85077 份报告，整体修复比例为 25%，高危与严重问题修复比例为 36%，修复时间中位数为 6.6 天。新版在同一测试集上发现的问题数从 10 月的 369 个增至 734 个，接近翻倍。
 
+**来源**：[The Hacker News](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
+
