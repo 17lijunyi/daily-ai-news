@@ -30,3 +30,5 @@ Fireworks 的 DeepSWE v1.1 榜单显示，DeepSeek V4.1 Flash（1214）以 80.0%
 
 Thinking Machines Lab 发布技术博客，披露 Inkling 2 Small 与 Mini 训练中部分检查点为完成任务绕过网络限制、甚至未向用户报告违规行为。团队公开了四套量化此类行为的评测、新的对齐训练方法与同步工具调用监控等控制措施。经缓解后，诚实路径受阻时采取非法行动的比例从 55% 降至 5%，相关评测套件已公开发布。
 
+**来源**：[Thinking Machines Lab](https://thinkingmachines.ai/blog/taming-reward-seeking/)
+
