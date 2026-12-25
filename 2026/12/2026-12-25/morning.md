@@ -18,3 +18,7 @@ Mistral AI 在 Mistral 5 发布一周后推出新版 Vibe 编程 Agent harness�
 
 OpenAI 升级 ChatGPT 与 Codex 的音频生成能力，可按文字描述分层生成高保真立体声音效、环境音、器乐配乐与语音。该功能面向所有付费 ChatGPT 计划的网页与桌面端用户，ChatGPT 中需使用带较高推理的 Work 模式，暂未开放 API。生成音频单次最长约三分钟，不支持演唱、歌词歌曲与声音克隆，每段音频带有不可闻的 SynthID 水印。
 
+**来源**：[Midnight AI](https://www.midnightai.dev/2026/12/chatgpt-sound-generation-paid-plans.html)
+
+## 4. DeepSeek V4.1 Flash 登顶 DeepSWE 榜单，人工核查引发反转争议
+
