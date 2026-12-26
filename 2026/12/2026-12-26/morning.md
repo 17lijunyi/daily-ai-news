@@ -6,3 +6,7 @@
 
 日本经济产业省与 NEDO 从 5 家申请机构中选定 Sakana AI，承接 2026 至 2028 财年的物理 AI 模型研发项目，政府支持上限为 220 亿日元。Sakana AI 计划从预训练阶段自研面向智能体的语言模型，以及从真实世界数据学习物理规律的世界模型，用于机器人、无人机等机器的安全动作。
 
+**来源**：[Dealroom](https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/)
+
+## 2. 特朗普称将签署 AI 芯片出口管制法案，中方警告反制
+
