@@ -12,3 +12,7 @@
 
 美国总统特朗普 12 月 24 日表示将签署国会一致通过的《2026 年出口管制现代化法》，该法案将进一步限制中国获取美国先进 AI 芯片，同时保留总统决定可售芯片范围的裁量空间。中国外交部称该法案严重偏离中美共识，如成法将采取坚决反制措施。
 
+**来源**：[美联社 via Broadband Breakfast](https://broadbandbreakfast.com/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips/)
+
+## 3. 《科学》研究：患者一反驳，医疗聊天机器人安全建议保持率从 96% 跌至 17%
+
