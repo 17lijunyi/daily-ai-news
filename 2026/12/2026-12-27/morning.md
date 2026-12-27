@@ -8,3 +8,11 @@
 
 **来源**：[TradingView](https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/)
 
+## 2. 蚂蚁 inclusionAI 开源 Ling-3.3-flash，560B 多模态模型采用 MIT 许可
+
+蚂蚁集团旗下 inclusionAI 发布原生多模态混合专家模型 Ling-3.3-flash，总参数约 5600 亿、每 token 激活 250 亿，支持文本、图像与视频输入和 100 万 token 上下文，权重以 MIT 许可开源、无营收门槛。模型卡报告其 Artificial Analysis 智能指数为 41 分，但权重约 567GB，官方完整上下文部署方案需要多张高端 GPU，自行托管门槛仍然很高。
+
+**来源**：[AgentsCamp](https://agentscamp.com/news/2026-12-26-ant-inclusionai-ling-3-3-flash-open-weights)
+
+## 3. 国家数据局：中国日均词元调用量超过 1200 万亿
+
