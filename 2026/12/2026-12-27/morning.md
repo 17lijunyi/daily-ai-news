@@ -32,3 +32,9 @@
 
 **来源**：[TheStreet](https://www.thestreet.com/latest-news/softbank-paused-ipo-ohio-funding-gap)
 
+## 6. 法庭文件披露：Meta 每年为 AI 新闻授权支出逾 1 亿美元
+
+Entrepreneur Media 诉 Meta 版权案 12 月 23 日提交的法庭文件引用 Meta 内容授权负责人证词称，公司在新闻授权交易上的年化支出「超过 1 亿美元」。文件还披露，Meta 与一家未具名新闻出版商的协议为每年 1120 万美元的实时 AI 使用费，外加每年 439 万美元的存档训练授权选项费，且该选项已被行使。
+
+**来源**：[TradingView](https://www.tradingview.com/news/binance_news:29b5049bb094b:0-meta-spends-more-than-100-million-a-year-on-news-licensing-for-ai-products/)
+
