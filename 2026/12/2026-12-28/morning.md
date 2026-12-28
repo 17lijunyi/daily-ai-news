@@ -36,3 +36,5 @@ DeepSeek 于北京时间 12 月 27 日凌晨在 GitHub 发布开源智能体框�
 
 Perplexity 首席执行官 Aravind Srinivas 12 月 27 日称，公司多模型、多智能体编程 harness 上线九天已跨过 2 万亿 token，统计涵盖 Mac 应用、Windows 应用与命令行界面，其中最近 1 万亿来自最后一天。该产品 Perplexity for Engineering 于 12 月 17 日上线，可在同一环境运行前沿模型与开源权重模型，并让多个模型在开拉取请求前共同检查同一份代码差异。Perplexity 未公布开发者数量、任务数量或统计口径，假期赠送的额度也使这段用量并非纯付费需求的干净样本。
 
+**来源**：[MonoScoops](https://review.monoscoops.com/story/perplexity-coding-harness-tokens-engineering-launch-42abd3c6/)
+
