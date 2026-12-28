@@ -18,3 +18,7 @@
 
 SK 海力士 12 月 27 日宣布已完成下一代 AI 高带宽内存 HBM4E 的开发并开始量产，首批为 8 层堆叠、单颗 32GB 的规格，比原先信号的 2027 年时间表提前。该产品由八颗 32Gb DRAM 芯片垂直堆叠而成，公司称每引脚速度超过 16Gbps、能效比上一代 HBM4 提升 20% 以上。SK 海力士表示提前量产可向多家全球客户供应量产级样品用于验证，但尚未公布客户名单与正式出货时间。
 
+**来源**：[GuruFocus / PR Newswire](https://www.gurufocus.com/news/9272773/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e)
+
+## 4. DeepSeek Harness 发布 0.4.0-rc.1，新增会话全文搜索与分任务辅助模型
+
