@@ -24,3 +24,5 @@ SK 海力士 12 月 27 日宣布已完成下一代 AI 高带宽内存 HBM4E 的�
 
 DeepSeek 于北京时间 12 月 27 日凌晨在 GitHub 发布开源智能体框架 DeepSeek Harness 的 v0.4.0-rc.1，这是 0.4 系列的第一个候选版，仍标记为预发布而非稳定版。新版可在侧边栏全文搜索会话标题、消息正文、思考内容与工具调用记录，并允许标题生成、翻译、时间线与自动审查等辅助任务各用不同模型。工作区也改为可挂载多个本地目录，但发布说明包含面向开发者的迁移变更，升级前需先看说明。
 
+**来源**：[KnowFlowHub](https://www.knowflowhub.com/en/content/news/2026-12-27/deepseek-harness-040-rc1-session-search-aux-models-2026-12-27)
+
