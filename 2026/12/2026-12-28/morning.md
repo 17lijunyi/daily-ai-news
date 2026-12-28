@@ -30,3 +30,5 @@ DeepSeek 于北京时间 12 月 27 日凌晨在 GitHub 发布开源智能体框�
 
 蚂蚁集团旗下 inclusionAI 12 月 27 日发布 Uni-Merge-Qwen4-35B-A3B-General-10in1，以 Apache-2.0 许可开源，将 10 个基于 Qwen4-35B-A3B 的专家微调模型合并为单个检查点，其中包括 3 个完整权重与 7 个 LoRA 或手术式适配器。官方称该合并采用 CalibFlow 方法，无需重新训练且不增加推理开销，模型卡自报 19 项核心基准平均分由基座的 75.13% 提升至 77.64%。同日还发布了官方 GGUF 量化权重与免训练模型合并工具包，相关分数为发布方自测、尚无独立评测。
 
+**来源**：[GitHub / inclusionAI](https://github.com/inclusionAI/Uni-merge)
+
