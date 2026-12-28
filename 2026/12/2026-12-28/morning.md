@@ -26,3 +26,5 @@ DeepSeek 于北京时间 12 月 27 日凌晨在 GitHub 发布开源智能体框�
 
 **来源**：[KnowFlowHub](https://www.knowflowhub.com/en/content/news/2026-12-27/deepseek-harness-040-rc1-session-search-aux-models-2026-12-27)
 
+## 5. 蚂蚁 inclusionAI 开源 Uni-Merge，免训练合并 10 个专家模型
+
