@@ -32,3 +32,5 @@ DeepSeek 于北京时间 12 月 27 日凌晨在 GitHub 发布开源智能体框�
 
 **来源**：[GitHub / inclusionAI](https://github.com/inclusionAI/Uni-merge)
 
+## 6. Perplexity 称其编程 harness 九天处理 2 万亿 token，半数来自最后一天
+
