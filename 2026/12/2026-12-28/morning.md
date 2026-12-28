@@ -8,3 +8,5 @@
 
 **来源**：[Reuters](https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/)
 
+## 2. 全国人大常委会开始审议人工智能法草案，条文尚未公布
+
