@@ -14,3 +14,5 @@
 
 **来源**：[Capital Times](https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/)
 
+## 3. SK 海力士提前量产 HBM4E，8 层堆叠 32GB 规格先行
+
