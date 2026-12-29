@@ -12,3 +12,7 @@ OpenAI 于 12 月 28 日为 Codex Cloud 加入 iPhone 和 iPad 应用的实时�
 
 Claude Desktop 中一个名为 Umber Finch 的设备检查模块被逆向分析曝光后，Anthropic 已将其从最新 Windows 与 macOS 版本中移除。Anthropic 工程师 Addy Osmani 表示，这是在部分账号上用于打击账号农场和转售访问的测试，未读取用户聊天，现已关闭；若今后纳入反滥用体系，会再说明其工作原理。
 
+**来源**：[The Register](https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502)
+
+## 3. 原力灵机开源 50 亿参数机器人基础模型 DM1-Flash，Apache 2.0 许可
+
