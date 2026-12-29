@@ -4,3 +4,5 @@
 
 ## 1. OpenAI 为 Codex Cloud 上线 iPhone 与 iPad 应用实时预览，无需配置 Xcode
 
+OpenAI 于 12 月 28 日为 Codex Cloud 加入 iPhone 和 iPad 应用的实时预览，用户在桌面或手机上描述想要的 iOS 应用，即可在聊天旁直接操作预览并迭代修改。该功能面向已开通 Codex Cloud 的 ChatGPT Plus、Pro 和 Business 用户，预览在浏览器中运行、只支持 SwiftUI 的一部分；正式构建、签名和安装原生应用仍需要一台装有 Xcode 的 Mac。
+
