@@ -8,3 +8,5 @@ OpenAI 于 12 月 28 日为 Codex Cloud 加入 iPhone 和 iPad 应用的实时�
 
 **来源**：[9to5Mac](https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/)
 
+## 2. Anthropic 移除 Claude Desktop 中的 Umber Finch 设备检查模块，称其为反滥用测试
+
