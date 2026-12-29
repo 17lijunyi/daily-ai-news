@@ -20,3 +20,5 @@ Claude Desktop 中一个名为 Umber Finch 的设备检查模块被逆向分析�
 
 **来源**：[GitHub / Dexmal](https://github.com/dexmal/opendm)
 
+## 4. 小鹏官宣芯片公司极睿智芯，图灵 AI 芯片拓展至 L4 级重载场景
+
