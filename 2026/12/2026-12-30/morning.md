@@ -8,3 +8,7 @@
 
 **来源**：[Google Blog](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 
+## 2. AWS 预览 Bedrock Managed Agents，托管运行 Codex harness
+
+AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for OpenAI 预览版，把 Codex 的 agent harness 作为托管服务放在 Bedrock 上运行，负责模型调用、会话状态与上下文压缩。命令和本地工具仍在客户自控的执行环境里运行，请求用 AWS IAM 签名而非 OpenAI API 密钥，预览期不另收托管费。
+
