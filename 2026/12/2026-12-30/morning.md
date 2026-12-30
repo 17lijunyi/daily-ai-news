@@ -26,3 +26,5 @@ AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for O
 
 **来源**：[KivoRent News](https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams)
 
+## 5. 新加坡起诉 Megaspeed 涉嫌非法转移 576 台英伟达芯片服务器
+
