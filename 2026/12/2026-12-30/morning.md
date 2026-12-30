@@ -28,3 +28,7 @@ AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for O
 
 ## 5. 新加坡起诉 Megaspeed 涉嫌非法转移 576 台英伟达芯片服务器
 
+新加坡 12 月 28 日起诉云计算公司 Megaspeed International，指其与 Aperia International 合谋转移 576 台含英伟达芯片的服务器，涉案金额约 1.6184 亿美元，包括 512 台戴尔与 64 台华硕服务器。案件定于 2027 年 2 月 22 日再审，整个调查中已有 5 名个人与 7 家公司被起诉。
+
+**来源**：[Data Center Knowledge](https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case)
+
