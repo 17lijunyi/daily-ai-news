@@ -12,3 +12,5 @@
 
 AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for OpenAI 预览版，把 Codex 的 agent harness 作为托管服务放在 Bedrock 上运行，负责模型调用、会话状态与上下文压缩。命令和本地工具仍在客户自控的执行环境里运行，请求用 AWS IAM 签名而非 OpenAI API 密钥，预览期不另收托管费。
 
+**来源**：[AI Insiders](https://aiinsiders.net/article/aws-now-runs-openais-codex-agent-loop-on-bedrock-in-preview)
+
