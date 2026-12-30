@@ -22,3 +22,7 @@ AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for O
 
 ## 4. 微软亚洲研究院 SMAT 无上级智能体团队通过率 73.05%
 
+微软亚洲研究院与华中科技大学、复旦大学的 SMAT 自组织智能体团队研究近日公开：所有编程智能体权限平等，可互相召唤、暂停与退役，没有中央指挥者。在 ProgramBench 五道最难程序重建题上，SMAT 平均隐藏测试通过率达 73.05%，高于固定 32 智能体团队的 64.14%，模型调用成本低约 43%。该工作为预印本，尚未经独立复现。
+
+**来源**：[KivoRent News](https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams)
+
