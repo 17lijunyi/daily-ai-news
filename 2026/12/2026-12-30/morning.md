@@ -32,3 +32,7 @@ AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for O
 
 **来源**：[Data Center Knowledge](https://www.datacenterknowledge.com/infrastructure/singapore-charges-megaspeed-in-162m-nvidia-server-transfer-case)
 
+## 6. 中国部分腿式机器人出口管制 12 月 29 日正式生效
+
+商务部、海关总署 2026 年第 63 号公告 12 月 29 日实施，对部分腿式机器人相关物项实施出口管制，足式机器人只要触发含电池总重 80 公斤、最大速度 20 公里每小时等任一门槛即需申领许可。一体化关节、专用软件与相关技术也在管制清单内，商务部此前表示符合规定的申请将予以批准。
+
