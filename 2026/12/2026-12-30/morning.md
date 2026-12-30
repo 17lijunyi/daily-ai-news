@@ -14,3 +14,7 @@ AWS 12 月 28 日在机器学习博客介绍 Amazon Bedrock Managed Agents for O
 
 **来源**：[AI Insiders](https://aiinsiders.net/article/aws-now-runs-openais-codex-agent-loop-on-bedrock-in-preview)
 
+## 3. 摩尔线程发布 MTT S6000 与夸娥十万卡集群方案
+
+摩尔线程 12 月 29 日在 MUSA 开发者大会发布旗舰 GPU MTT S6000，称其 AI 算力为上一代 S5000 的 3 倍、原生支持 FP4 至 FP64 全精度，并同步公布 256 卡超节点与 240 EFLOPS 的夸娥十万卡级集群方案。公司公告同时提示，新产品仍处于客户技术对接与订单沟通阶段，尚未形成销售收入，十万卡方案尚待商业化验证。
+
