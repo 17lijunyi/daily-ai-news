@@ -26,3 +26,9 @@ Simeron Technologies 12 月 29 日以 Apache 2.0 发布基于 Qwen3.5-4B 的 Mar
 
 **来源**：[AgentsCamp](https://agentscamp.com/news/2026-12-30-simeron-marlin-4b-open-weights-benchmark-audit)
 
+## 5. Artificial Analysis 称 12 月新模型几乎包揽智能与速度前沿
+
+独立评测机构 Artificial Analysis 的智能对单任务耗时前沿上，几乎全部模型都是 Anthropic、OpenAI 与谷歌在 12 月发布的。慢而强的一端是 Claude Opus 5.6，智能指数 65、每任务约 27 分钟；快的一端是 OpenAI 的 GPT-6 Luna，每任务约 29 秒。同期进入前沿的还有 Sonnet 5.6、Claude Fable 5.2、GPT-6.3 Astra 与 Gemini 系列新模型。
+
+**来源**：[Crypto Briefing](https://cryptobriefing.com/anthropic-openai-google-ai-frontier-december/)
+
