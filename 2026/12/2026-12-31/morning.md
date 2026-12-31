@@ -20,3 +20,9 @@ Telegram 的离线语音识别库 TinyASR 每种语言包约 35MB、覆盖 75 �
 
 **来源**：[explainx.ai](https://explainx.ai/blog/telegram-tinyasr-on-device-speech-recognition-30-mb-75-languages-gpl-december-2026)
 
+## 4. Simeron 开源 Marlin-4B，2.6GB 量化文件与 66.0% 六项均分并非同一构建
+
+Simeron Technologies 12 月 29 日以 Apache 2.0 发布基于 Qwen3.5-4B 的 Marlin-4B 与 Marlin-9B 开放权重。2.6GB 的 Q4_K_M 文件在 Apple M4 Max 上约 114.9 token/秒，而宣传的六项评测均分 66.0% 来自 H100 上的 BF16 运行，标准解码下为 64.8%，且仍落后 Gemma 4 12B 的 78.0%。原始评测日志已公开，可自行核对精度差异。
+
+**来源**：[AgentsCamp](https://agentscamp.com/news/2026-12-30-simeron-marlin-4b-open-weights-benchmark-audit)
+
