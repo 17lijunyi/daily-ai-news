@@ -8,3 +8,9 @@
 
 **来源**：[The Hindu BusinessLine](https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece)
 
+## 2. 字节跳动 Seed 发布 SeedWorld 1.0 Preview，可编程世界模型仅邀企业试用
+
+字节跳动 Seed 团队 12 月 29 日发布 SeedWorld 1.0 Preview，定位为可编程世界模型：空间布局、物体运动、相机视角与事件逻辑可分别设定，世界在运行中可持续交互，而非只生成一段成片。字节称其在五项公开基准上超过此前最佳已公布结果，数据截至 12 月 15 日，但均为厂商自报、尚无独立复现。目前仅邀企业合作伙伴试用，无公开 API、开放权重与定价。
+
+**来源**：[ModelBrief](https://modelbrief.app/seedworld-1-0-preview/articles/launch-overview/)
+
