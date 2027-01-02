@@ -24,3 +24,5 @@ River AI 于 12 月 31 日在 Hugging Face 发布开放权重基础模型 River-
 
 全国人大常委会 12 月 31 日公布《中华人民共和国人工智能法（草案）》全文，草案共 6 章 81 条，公开征求意见至 2027 年 1 月 29 日。草案对「重要 AI」设定最高等级的安全管理义务，涉及失控等极端风险的违法行为最高可处 1000 万元罚款，并可责令中断系统运行。草案还设有免费开源开发者的附条件免责条款，施行日期目前留空，后续仍需进一步审议。
 
+**来源**：[Growth Engineer](https://growthengineer.ai/news/china-opens-81-article-draft-ai-law-for-public-comment-until-january-29)
+
