@@ -26,3 +26,5 @@ River AI 于 12 月 31 日在 Hugging Face 发布开放权重基础模型 River-
 
 **来源**：[Growth Engineer](https://growthengineer.ai/news/china-opens-81-article-draft-ai-law-for-public-comment-until-january-29)
 
+## 5. Gemini 3.8 与 3.6 Flash API 价格 1 月 1 日起翻倍
+
