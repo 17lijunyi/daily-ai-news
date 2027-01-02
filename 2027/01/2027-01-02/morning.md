@@ -30,3 +30,5 @@ River AI 于 12 月 31 日在 Hugging Face 发布开放权重基础模型 River-
 
 谷歌 Gemini API 价格页显示，Gemini 3.8 Flash 与 3.6 Flash 的付费价格自 2027 年 1 月 1 日起翻倍，标准档输入由每百万 token 0.75 美元涨至 1.50 美元，输出由 3.75 美元涨至 7.50 美元。上下文缓存与缓存存储价格同步翻倍，Batch、Flex 与 Priority 等档位也按相同倍数上调，免费档不受影响。报道称这属于此前公布的介绍价到期转入标准价，涨价后 Flash 的标价已与 Gemini 4 Hydrogen 的标准档持平。
 
+**来源**：[App Developer Magazine](https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/)
+
