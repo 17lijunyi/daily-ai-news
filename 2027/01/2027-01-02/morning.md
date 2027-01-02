@@ -14,3 +14,5 @@ River AI 于 12 月 31 日在 Hugging Face 发布开放权重基础模型 River-
 
 **来源**：[Dealroom](https://dealroom.co/news/186100-river-ai-s-2-66t-parameter-open-model-built-by-four-people-in-60-days/)
 
+## 3. 中国移动拟集采 1375 台平头哥 AI 服务器，共 1.1 万张加速卡
+
