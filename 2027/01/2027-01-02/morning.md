@@ -32,3 +32,5 @@ River AI 于 12 月 31 日在 Hugging Face 发布开放权重基础模型 River-
 
 **来源**：[App Developer Magazine](https://appdevelopermagazine.com/gemini-api-pricing-doubles-for-flash/)
 
+## 6. OpenAI 承认桌面应用曾在关闭数据收集后仍上传本地代码
+
