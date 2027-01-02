@@ -8,3 +8,5 @@ SpaceXSI 于 12 月 31 日开放 Grok 5 的申请制测试，面向编码、工�
 
 **来源**：[The Decoder](https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/)
 
+## 2. River AI 开放 2.66 万亿参数 River-1-Base 权重
+
